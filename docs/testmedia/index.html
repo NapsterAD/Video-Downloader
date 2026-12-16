@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>NOVA media detection fixture</title></head>
+<body>
+  <h1>Media detection fixture</h1>
+  <video controls width="320" src="https://cdn.example.com/sample.mp4"></video>
+  <video controls width="320">
+    <source src="https://cdn.example.com/live.m3u8" type="application/x-mpegURL">
+  </video>
+  <script>
+    // Simulates a page that only sets the source after load (SPA behaviour).
+    setTimeout(function () {
+      var v = document.createElement('video');
+      v.src = 'https://cdn.example.com/late.webm';
+      document.body.appendChild(v);
+    }, 500);
+  </script>
+</body>
+</html>

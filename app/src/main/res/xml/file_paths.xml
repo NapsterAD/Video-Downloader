@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="nova_movies" path="Movies/" />
+    <files-path name="nova_internal" path="downloads/" />
+    <!-- Finished downloads live in the public Nova folders so Gallery sees
+         them; FileProvider still needs an explicit mapping to share them. -->
+    <external-path name="nova_public_movies" path="Movies/Nova/" />
+    <external-path name="nova_public_music" path="Music/Nova/" />
+</paths>

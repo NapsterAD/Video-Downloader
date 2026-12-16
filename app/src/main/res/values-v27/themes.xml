@@ -1,0 +1,7 @@
+<resources>
+    <!-- Light navigation icons are only available from API 27. -->
+    <style name="Theme.Nova" parent="Theme.Nova.Base">
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

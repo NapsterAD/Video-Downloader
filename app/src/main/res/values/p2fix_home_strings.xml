@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- P2 font-200 home fix: short single-line search hint that stays legible
+         beside the 40dp grab button at font_scale 2.0 (the full
+         "Paste URL or search trending" clipped to a meaningless ellipsis).
+         Home-owned only; never add these to the shared strings.xml. -->
+    <string name="p2fix_home_search_hint">Search or paste a link</string>
+    <string name="p2fix_home_search_hint_large">Search link</string>
+</resources>

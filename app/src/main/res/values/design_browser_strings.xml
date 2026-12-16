@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen 2 · Browser brand header -->
+    <string name="design_browser_premium">PREMIUM</string>
+
+    <!-- Screen 2 · Detected-media preview card -->
+    <string name="design_browser_live">LIVE</string>
+    <string name="design_browser_estimated_size">~ %1$s</string>
+    <string name="design_browser_download_now">Download now</string>
+    <!-- Large-text address hint: the full "Search or enter website" clips to
+         "Search or ente…" at 200%. -->
+    <string name="address_hint_large">Search or URL</string>
+    <!-- Lime commit action shown while the address field is being edited. -->
+    <string name="browser_go_action">Go</string>
+    <!-- NewPipe-backed sources added 2026-11-25. -->
+    <string name="browser_source_bandcamp">Bandcamp</string>
+    <string name="browser_source_peertube">PeerTube</string>
+    <string name="browser_source_mediaccc">MediaCCC</string>
+</resources>

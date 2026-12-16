@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+.idea/
+.DS_Store/
+/build
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+.dsh_tmp_*.js
+/classes.jar
+
+# standalone CrewAI harness with its own git repo
+nova_ui_audit/
+
+# release signing secrets
+keystore.properties
+*.jks
+*.keystore

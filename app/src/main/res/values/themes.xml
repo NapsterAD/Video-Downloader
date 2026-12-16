@@ -1,0 +1,21 @@
+<resources>
+    <!--
+      Launch theme: the lime canvas of the Compose intro. The system splash
+      icon is transparent so Android 12+ shows one continuous lime surface
+      instead of an icon screen followed by the animated splash.
+    -->
+    <style name="Theme.Nova.Base" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/nova_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
+        <item name="windowSplashScreenAnimationDuration">0</item>
+        <item name="postSplashScreenTheme">@style/Theme.Nova.Main</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.Nova" parent="Theme.Nova.Base" />
+
+    <style name="Theme.Nova.Main" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/nova_splash_background</item>
+    </style>
+</resources>

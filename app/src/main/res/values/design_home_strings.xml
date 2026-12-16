@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen 1 · Home (Stitch hybrid: NOVA header + idle hero) -->
+    <string name="home_brand_subtitle">Discover videos &amp; music</string>
+    <string name="home_hero_title">Ready to Download</string>
+    <string name="home_hero_subtitle">Paste any video or audio URL below to fetch and start downloading</string>
+    <string name="home_clipboard_hint">Auto-detects copied clipboard links</string>
+    <string name="design_grab_action">Grab</string>
+
+    <!-- Active download card -->
+    <string name="design_active_destination">Downloading to %1$s</string>
+    <string name="design_peak_speed_unknown">—</string>
+
+    <!-- Metric cards -->
+    <string name="design_metric_available">AVAILABLE</string>
+    <string name="design_metric_speed_peak">SPEED PEAK</string>
+    <string name="design_metric_active_tasks">ACTIVE</string>
+    <string name="design_metric_free_percent">%1$d%%</string>
+    <string name="design_metric_active_count">%1$d Live</string>
+
+    <!-- Supported portals -->
+    <string name="design_portals_title">Supported Portals</string>
+
+    <!-- Curated trending: honest portal suggestions (no invented videos) -->
+    <string name="design_trending_title">Curated Trending</string>
+    <string name="design_tab_cinema">Cinema</string>
+    <string name="design_tab_music">Music</string>
+    <string name="design_tab_tech">Tech</string>
+    <string name="design_suggested_badge">Suggested portal</string>
+    <string name="design_open_portal">Open portal in browser</string>
+
+    <string name="design_suggest_cinema_1_title">Cinema on YouTube</string>
+    <string name="design_suggest_cinema_1_sub">Open YouTube to browse films</string>
+    <string name="design_suggest_cinema_2_title">Cinema on Vimeo</string>
+    <string name="design_suggest_cinema_2_sub">Open Vimeo to browse films</string>
+    <string name="design_suggest_music_1_title">Music on YouTube</string>
+    <string name="design_suggest_music_1_sub">Open YouTube to browse music</string>
+    <string name="design_suggest_music_2_title">Music on TikTok</string>
+    <string name="design_suggest_music_2_sub">Open TikTok to browse music</string>
+    <string name="design_suggest_tech_1_title">Tech on YouTube</string>
+    <string name="design_suggest_tech_1_sub">Open YouTube to browse tech</string>
+    <string name="design_suggest_tech_2_title">Tech on Dailymotion</string>
+    <string name="design_suggest_tech_2_sub">Open Dailymotion to browse tech</string>
+</resources>

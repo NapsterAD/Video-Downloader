@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      P2 accessibility pass for the downloads area. New strings live ONLY
+      here (never in the shared strings.xml). Failure copy stays plain
+      language: no raw endpoint, host:port or query string is ever shown.
+    -->
+    <string name="p2_downloads_error_denied">This server denied access to the file. Try Retry.</string>
+    <string name="p2_downloads_error_not_found">The file could not be found on the server.</string>
+    <string name="p2_downloads_error_timeout">The server took too long to respond. Try Retry.</string>
+    <string name="p2_downloads_error_connect">Couldn\'t connect to the server. Check your connection and retry.</string>
+    <string name="p2_downloads_error_generic">Download failed. Tap Retry to try again.</string>
+</resources>

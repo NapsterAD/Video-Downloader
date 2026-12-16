@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings hub / child screens. Keep new settings copy here, not in the
+         shared strings.xml. -->
+    <string name="settings_transfers">Transfers</string>
+    <string name="settings_appearance_section">Theme &amp; text</string>
+    <string name="settings_permissions_section">System access</string>
+    <string name="settings_storage_section">Data &amp; security</string>
+</resources>

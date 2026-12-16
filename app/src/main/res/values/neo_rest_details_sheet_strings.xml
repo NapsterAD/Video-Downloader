@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Neo-Luxe Editorial restyle of DownloadDetailsScreen + DownloadOptionsSheet
+      (docs/NEO_LUXE_REST_SPEC.md). New strings for these two files live ONLY
+      here — never in the shared strings.xml. Every value renders beside real
+      Room / filesystem / stream data; there is no placeholder content.
+    -->
+
+    <!-- Micro-caption above the real media summary in the details screen. -->
+    <string name="neo_rest_details_media_caption">Media</string>
+
+    <!-- Micro-caption on the inverted obsidian transfer-status card. -->
+    <string name="neo_rest_details_status_caption">Transfer status</string>
+
+    <!-- Local-path copy affordance (content description + confirmation). -->
+    <string name="neo_rest_details_copy_path">Copy download path</string>
+    <string name="neo_rest_details_path_copied">Path copied to clipboard</string>
+
+</resources>

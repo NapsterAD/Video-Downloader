@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Downloads dashboard (screens 4 & 6). All values are real app state. -->
+    <string name="downloads_pause_all">Pause all</string>
+    <string name="downloads_resume_all">Resume all</string>
+    <string name="downloads_waiting_wifi">Waiting for Wi-Fi</string>
+    <string name="downloads_retry_wait">Retrying shortly</string>
+    <string name="downloads_downloading_now">Downloading now</string>
+    <string name="downloads_queued_now">Queued transfers</string>
+    <string name="downloads_recently_completed">Recently completed</string>
+    <string name="downloads_clear_all">Clear all</string>
+    <string name="downloads_clear_all_title">Clear finished downloads?</string>
+    <string name="downloads_clear_all_text">Completed and canceled entries are removed from this list. Files on your device are kept.</string>
+    <string name="downloads_needs_attention">Needs attention</string>
+
+    <!-- Failure taxonomy labels (FailureKind): the failed row leads with the
+         category so Retry/Free space/Remove is not a guessing game. -->
+    <string name="failure_kind_network">Network issue</string>
+    <string name="failure_kind_http">Server error</string>
+    <string name="failure_kind_manifest">Stream error</string>
+    <string name="failure_kind_merge">Merge failed</string>
+    <string name="failure_kind_junk">Not a media file</string>
+    <string name="failure_kind_storage">Storage full</string>
+    <string name="failure_kind_unknown">Download failed</string>
+    <string name="action_free_space">Free space</string>
+
+    <string name="downloads_disk_title">Disk storage</string>
+    <string name="downloads_disk_subtitle">Internal solid state drive</string>
+    <string name="downloads_disk_allocated">%1$d%% allocated</string>
+    <string name="downloads_disk_free">%1$s free</string>
+    <string name="downloads_disk_total">Total %1$s</string>
+    <string name="downloads_disk_nova">NOVA %1$s</string>
+    <string name="downloads_disk_system">System OS %1$s</string>
+
+    <string name="downloads_time_just_now">Just now</string>
+    <string name="downloads_time_minutes_ago">%1$dm ago</string>
+    <string name="downloads_time_hours_ago">%1$dh ago</string>
+    <string name="downloads_progress_bytes">%1$s of %2$s</string>
+    <string name="downloads_open_file">Open</string>
+</resources>

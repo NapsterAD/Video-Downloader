@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Neo-Luxe Editorial restyle of the Downloads screen
+      (docs/NEO_LUXE_REVAMP_SPEC.md, nova_downloads_manager mockup).
+      New strings for this screen live ONLY here — never in the shared
+      strings.xml. All values render beside real Room / StatFs / speed data.
+    -->
+
+    <!-- Transfer progress ledger line under the clay/lime track. -->
+    <string name="neo_downloads_percent_completed">%1$d%% completed</string>
+    <string name="neo_downloads_finishing">Finishing…</string>
+    <string name="neo_downloads_time_remaining">%1$s</string>
+
+    <!-- Disk storage stat tile: free-space value caption. -->
+</resources>

@@ -1,0 +1,865 @@
+<resources>
+    <string name="app_name">NOVA</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_library">Library</string>
+
+    <!-- Home / Discover -->
+    <string name="home_search_hint">Search videos or paste a link</string>
+    <string name="home_shortcut_youtube">YouTube</string>
+    <string name="home_shortcut_facebook">Facebook</string>
+    <string name="home_shortcut_instagram">Instagram</string>
+    <string name="home_shortcut_more">More</string>
+    <string name="home_shortcut_tiktok">TikTok</string>
+    <string name="home_shortcut_reddit">Reddit</string>
+    <string name="home_shortcut_vimeo">Vimeo</string>
+    <string name="home_shortcut_dailymotion">Dailymotion</string>
+
+    <!-- Browser -->
+    <string name="browser_title">Browser</string>
+    <string name="browser_subtitle">Browse and download supported videos</string>
+    <string name="address_hint">Search or enter URL</string>
+    <string name="new_tab_title">New tab</string>
+    <string name="shortcuts_title">Shortcuts</string>
+    <string name="shortcuts_add">Add shortcut</string>
+    <string name="shortcuts_add_title">Add a shortcut</string>
+    <string name="shortcuts_edit_title">Edit shortcut</string>
+    <string name="shortcuts_name">Name</string>
+    <string name="shortcuts_url">Address</string>
+    <string name="shortcuts_empty">No shortcuts yet. Add the sites you download from.</string>
+    <string name="shortcuts_move_up">Move up</string>
+    <string name="shortcuts_move_down">Move down</string>
+    <string name="shortcut_trending">Trending</string>
+    <string name="shortcut_sites">Video sites</string>
+    <string name="shortcut_history">History</string>
+    <string name="shortcut_bookmarks">Bookmarks</string>
+    <string name="browser_ready_hint">Browse any site. NOVA will detect downloadable media.</string>
+    <string name="browser_video_detected">Video detected</string>
+    <string name="browser_menu">Browser menu</string>
+    <string name="browser_desktop_site">Desktop site</string>
+    <string name="browser_find_in_page">Find in page</string>
+    <string name="browser_find_hint">Find on page</string>
+    <string name="browser_find_none">No results</string>
+    <string name="browser_find_prev">Previous match</string>
+    <string name="browser_find_next">Next match</string>
+    <string name="browser_bookmark_add">Add bookmark</string>
+    <string name="browser_bookmark_remove">Remove bookmark</string>
+    <string name="browser_bookmarks">Bookmarks</string>
+    <string name="browser_bookmarks_empty">No bookmarks yet. Open a page and tap Add bookmark.</string>
+    <string name="browser_ad_blocker">Ad blocker</string>
+
+    <!-- Dedicated browser settings (opened from the browser's overflow menu). -->
+    <string name="browser_settings">Browser settings</string>
+    <string name="browser_search_engine">Search engine</string>
+    <string name="browser_search_engine_desc">Used for searches typed in the address bar</string>
+    <string name="browser_engine_duckduckgo">DuckDuckGo</string>
+    <string name="browser_engine_google">Google</string>
+    <string name="browser_engine_bing">Bing</string>
+    <string name="browser_section_browsing">Browsing</string>
+    <!-- Browser source directory: real sites the extraction stack supports. -->
+    <string name="browser_sources">Sources</string>
+    <string name="browser_sources_subtitle">Supported sites. NOVA detects media automatically.</string>
+    <string name="browser_sources_all">See all</string>
+    <string name="browser_sources_video">Video</string>
+    <string name="browser_sources_social">Social</string>
+    <string name="browser_sources_audio">Audio</string>
+    <string name="browser_source_twitch">Twitch</string>
+    <string name="browser_source_x">X</string>
+    <string name="browser_source_soundcloud">SoundCloud</string>
+    <string name="action_close">Close</string>
+
+    <!-- Downloads -->
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_subtitle">Manage your transfers</string>
+    <string name="downloads_empty_title">No downloads yet</string>
+    <string name="downloads_empty_subtitle">Open the browser, find a video and tap the lime button.</string>
+    <string name="downloads_empty_action">Open browser</string>
+    <string name="downloads_empty_completed_title">Nothing completed yet</string>
+    <string name="downloads_empty_completed_subtitle">Finished downloads land here and in your Library.</string>
+    <string name="downloads_empty_queued_title">Nothing queued</string>
+    <string name="downloads_empty_queued_subtitle">Videos waiting their turn appear here.</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_subtitle">Your media, available offline</string>
+    <string name="library_search_hint">Search downloaded files</string>
+    <string name="library_recent">Recent files</string>
+    <string name="library_empty_title">Your library is empty</string>
+    <string name="library_empty_subtitle">Completed downloads appear here for offline playback.</string>
+    <string name="library_empty_action">Open browser</string>
+    <string name="library_filter_empty_videos_title">No videos yet</string>
+    <string name="library_filter_empty_audio_title">No audio yet</string>
+    <string name="library_filter_empty_subtitle">Files of this type appear here once downloaded.</string>
+    <string name="library_search_clear">Clear search</string>
+
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_completed">Done</string>
+    <string name="filter_queued">Queued</string>
+    <string name="filter_failed">Failed</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_audio">Audio</string>
+    <string name="sort_recent">Recent</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_largest">Largest</string>
+    <string name="player_title">Now playing</string>
+    <string name="player_missing_file">File is no longer available</string>
+    <string name="player_seek">Seek</string>
+    <string name="player_speed">Playback speed</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_listen_background">Listen in background</string>
+    <string name="player_watch_video">Watch video</string>
+    <string name="player_audio_only">Audio only</string>
+    <string name="player_audio_mode_on">Audio only - video rendering is off</string>
+    <string name="player_rewind_10">Rewind 10 seconds</string>
+    <string name="player_forward_10">Forward 10 seconds</string>
+    <string name="player_rotate">Rotate screen</string>
+    <string name="player_previous">Previous item</string>
+    <string name="player_next">Next item</string>
+    <string name="player_subtitles">Subtitles</string>
+    <string name="player_audio_track">Audio track</string>
+    <string name="player_options">Playback options</string>
+    <string name="player_pip">Picture in picture</string>
+    <string name="player_lock">Lock controls</string>
+    <string name="player_unlock">Unlock controls</string>
+    <string name="player_locked">Controls locked</string>
+    <string name="player_loop">Loop</string>
+    <string name="player_loop_this_video">Loop this video</string>
+    <string name="player_off">Off</string>
+    <string name="player_on">On</string>
+    <string name="player_auto">Auto</string>
+    <string name="player_no_subtitles">No embedded subtitles</string>
+    <string name="player_no_audio_tracks">No alternate audio tracks</string>
+    <string name="player_aspect_ratio">Aspect ratio</string>
+    <string name="player_aspect_fit">Fit</string>
+    <string name="player_aspect_fill">Fill</string>
+    <string name="player_aspect_zoom">Zoom</string>
+    <string name="player_up_next">Up next</string>
+    <string name="player_up_next_empty">Nothing else in your library</string>
+    <string name="player_queue">Queue</string>
+    <string name="player_queue_empty">Queue is empty</string>
+    <string name="player_queue_now_playing">Now playing</string>
+    <string name="player_brightness">Brightness</string>
+    <string name="player_volume">Volume</string>
+    <string name="player_quick_speed">Speed</string>
+    <string name="player_quick_subtitles">Subtitles</string>
+    <string name="player_quick_audio">Audio</string>
+    <string name="player_quick_loop">Loop</string>
+    <string name="player_speed_x">%1$s&#215;</string>
+    <string name="player_track_number">Track %1$d</string>
+    <string name="player_playback_failed_title">Couldn\'t play this file</string>
+    <string name="player_playback_failed_text">The format may not be supported, or the file is no longer available.</string>
+    <string name="player_seek_back_feedback">-%1$d s</string>
+    <string name="player_seek_forward_feedback">+%1$d s</string>
+
+    <!-- Shared actions / status -->
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_refresh_link">Refresh link</string>
+    <string name="refresh_link_resumed">Link refreshed. Download resumed from where it stopped.</string>
+    <string name="refresh_link_restarted">Link refreshed. Starting over.</string>
+    <string name="refresh_link_failed">Could not refresh this link</string>
+    <string name="refresh_link_no_source">No saved source page, so the link cannot be refreshed</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_start_now">Start now</string>
+    <string name="action_play">Play</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_more">More actions</string>
+    <string name="status_waiting">Waiting</string>
+    <string name="status_waiting_for_wifi">Waiting for Wi-Fi</string>
+    <string name="status_retrying_in">Retrying in %1$s</string>
+    <string name="status_completed">Completed</string>
+    <string name="duplicate_title">You already have this video</string>
+    <string name="duplicate_resume">Resume existing</string>
+    <string name="duplicate_open">Open existing</string>
+    <string name="duplicate_again">Download again</string>
+    <string name="duplicate_keep">Keep one copy</string>
+    <string name="downloads_batches">Batches</string>
+    <string name="downloads_batch_progress">%1$d of %2$d finished · %3$d%%</string>
+    <string name="downloads_batch_failed">%1$d failed</string>
+    <string name="downloads_batch_retry">Retry failed</string>
+    <string name="downloads_file_missing">File missing. Remove or re-download.</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_connecting">Connecting…</string>
+
+    <!-- Download options sheet -->
+    <string name="download_sheet_title">Download video as</string>
+    <plurals name="download_formats_count">
+        <item quantity="one">%1$d format</item>
+        <item quantity="other">%1$d formats</item>
+    </plurals>
+    <string name="download_cta_no_size">Download</string>
+    <string name="label_video">Video</string>
+    <string name="label_format">Format</string>
+    <string name="label_quality">Quality</string>
+    <string name="label_stream">Stream</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Make NOVA work your way</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_search_hint">Search settings</string>
+    <string name="settings_search_no_results">No settings match “%1$s”</string>
+    <string name="settings_search_results">Search results</string>
+    <string name="settings_all_settings">All settings</string>
+    <string name="settings_state_on">On</string>
+    <string name="settings_state_off">Off</string>
+    <string name="settings_summary_pair">%1$s · %2$s</string>
+    <string name="settings_downloads">Downloads</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_text_size">Text size</string>
+    <string name="settings_text_size_value">%1$d%%</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_storage_privacy">Storage &amp; privacy</string>
+    <string name="settings_wifi_only">Wi-Fi only</string>
+    <string name="settings_wifi_only_desc">Only download over Wi-Fi</string>
+    <string name="settings_local_network">Local network access</string>
+    <string name="settings_local_network_desc">Allow downloads from LAN, loopback and link-local hosts (off by default)</string>
+    <string name="settings_secure_dns">Secure DNS (1.1.1.1)</string>
+    <string name="settings_secure_dns_desc">Encrypted DNS resolves sites blocked by this network</string>
+    <string name="settings_extraction">Extraction</string>
+    <string name="settings_newpipe_extractor">NewPipe extractor</string>
+    <string name="settings_newpipe_extractor_desc">Resolve video links with NewPipe when available</string>
+    <string name="settings_site_parsers">Site parsers</string>
+    <string name="settings_site_parsers_desc">Built-in parsers for supported sites</string>
+    <string name="settings_yt_dlp">yt-dlp extractor (Full)</string>
+    <string name="settings_yt_dlp_desc">Fallback extraction for 1000+ hosts and JS challenges</string>
+    <string name="settings_yt_dlp_update">Update yt-dlp</string>
+    <string name="settings_yt_dlp_update_desc">Check GitHub for the latest extractor definitions</string>
+    <string name="settings_yt_dlp_version">Installed version %1$s · tap to update</string>
+    <string name="settings_yt_dlp_updating">Updating yt-dlp…</string>
+    <string name="settings_extraction_health">Extractor diagnostics</string>
+    <string name="settings_extraction_health_desc">NewPipe %1$s · tap to verify extractor &amp; runtime</string>
+    <string name="settings_extraction_health_checking">Running extractor self-test…</string>
+    <string name="settings_extraction_health_update_avail">NewPipe %1$s installed (latest %2$s)</string>
+    <string name="settings_cobalt_enable">Self-hosted Cobalt fallback</string>
+    <string name="settings_cobalt_unconfigured_desc">Use your own Cobalt instance when direct extraction hits bot walls</string>
+    <string name="settings_cobalt_configured_desc">Using %1$s (skipped automatically in Private tabs)</string>
+    <string name="settings_cobalt_endpoint">Cobalt instance URL</string>
+    <string name="settings_cobalt_endpoint_unset">Not configured · adds 0 MB to app size</string>
+    <string name="settings_cobalt_dialog_title">Self-hosted Cobalt instance</string>
+    <string name="settings_cobalt_url_label">Instance URL</string>
+    <string name="settings_cobalt_url_hint">https://cobalt.example.com</string>
+    <string name="settings_cobalt_key_label">API key (optional)</string>
+    <string name="settings_cobalt_url_invalid">Enter a valid http:// or https:// Cobalt instance URL.</string>
+    <string name="settings_cobalt_privacy_note">NOVA sends POST / requests only as a last-resort fallback, never during Private tabs. For LAN servers, enable Local network access above.</string>
+    <string name="settings_open_source_licenses_full_addon">\n\nFull flavor includes embedded youtubedl-android / yt-dlp (Unlicense / GPL-3.0 Python runtime &amp; QuickJS) strictly outside Play builds.</string>
+    <string name="settings_concurrency_hint">simultaneous transfers</string>
+    <string name="settings_concurrency_value">%1$d simultaneous downloads</string>
+    <string name="settings_parallel_downloads">Parallel downloads</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_progress_notifications">Notifications</string>
+    <string name="settings_progress_notifications_desc">Download progress and controls</string>
+    <string name="settings_completion_notifications">Completion notifications</string>
+    <string name="settings_completion_notifications_desc">Notify when a file is ready</string>
+    <string name="settings_battery">Battery</string>
+    <string name="settings_battery_title">Battery settings</string>
+    <string name="settings_battery_desc">Manage in Android system settings</string>
+    <string name="settings_setup_guide">Setup guide</string>
+    <string name="settings_storage">Storage</string>
+    <string name="settings_storage_total">%1$s total on this device</string>
+    <string name="settings_storage_free">%1$s free</string>
+    <string name="settings_storage_free_of_total">%1$s free of %2$s</string>
+    <string name="settings_storage_used_percent">%1$d%% used</string>
+    <string name="settings_storage_free_legend">Free</string>
+    <string name="settings_download_location">Download location</string>
+    <string name="settings_storage_location">Downloads folder</string>
+    <string name="settings_storage_location_value">Movies/Nova · audio in Music/Nova</string>
+    <string name="settings_storage_gallery_note">Gallery sees finished downloads automatically.</string>
+    <string name="settings_storage_permission_title">Allow storage access</string>
+    <string name="settings_storage_permission_body">Android 9 and older need this to save downloads into Movies/Nova.</string>
+    <string name="settings_storage_permission_action">Allow</string>
+    <string name="settings_storage_permission_denied">Storage access denied. Downloads stay inside NOVA only.</string>
+    <string name="settings_storage_open_failed">No file manager found. Look for Movies/Nova.</string>
+    <string name="settings_folder">App media storage</string>
+    <string name="settings_folder_desc">Public downloads in Movies/Nova • app data stays private</string>
+    <string name="settings_all_files_title">All files access</string>
+    <string name="settings_all_files_on">Allowed. Special access is on.</string>
+    <string name="settings_all_files_off">Optional. Not needed for normal downloads.</string>
+    <string name="settings_all_files_note">Reserved for advanced file tools. Normal downloads use MediaStore and do not need this special system access.</string>
+    <string name="settings_clear_data">Clear browsing data</string>
+    <string name="settings_clear_data_desc">Cookies, history and cache</string>
+    <string name="settings_clear_data_done">Browsing data cleared</string>
+    <string name="settings_clear_data_failed">Couldn’t clear all browsing data</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+
+    <!-- Background setup / Onboarding -->
+    <string name="background_setup_title">Permissions &amp; setup</string>
+    <string name="background_setup_onboarding_title">Set up NOVA</string>
+    <string name="background_setup_subtitle">Allow essential permissions for reliable background downloads and playback</string>
+    <string name="background_setup_head_title">Download &amp; play in the background</string>
+    <string name="background_setup_feature">Onboarding overview</string>
+    <string name="background_setup_progress_ready">%1$d of %2$d essential ready</string>
+    <string name="background_setup_head_desc">NOVA keeps transfers moving in the background and saves public media cleanly. Private Vault PIN setup stays optional later inside Library → Vault.</string>
+    <string name="background_setup_recommended">Essential permissions</string>
+    <string name="background_setup_optional_section">Optional</string>
+    <string name="background_setup_notifications">Notifications</string>
+    <string name="background_setup_notifications_desc">Show transfer progress, completion alerts, and background playback controls</string>
+    <string name="background_setup_notifications_needed">Required for live progress &amp; controls · tap to allow</string>
+    <string name="background_setup_battery">Background battery</string>
+    <string name="background_setup_battery_desc">Allow unrestricted background battery so long transfers aren’t paused</string>
+    <string name="background_setup_battery_granted">Unrestricted · background delivery active</string>
+    <string name="background_setup_battery_missing">Optimized by Android · tap to open battery settings</string>
+    <string name="background_setup_storage">Save folder &amp; storage</string>
+    <string name="background_setup_storage_desc">Public Movies/Nova · survives uninstall · tap to manage</string>
+    <string name="background_setup_storage_granted_scoped">Ready · scoped MediaStore saves to Movies/Nova</string>
+    <string name="background_setup_storage_granted_legacy">Granted · ready to save into Movies/Nova</string>
+    <string name="background_setup_storage_missing_legacy">Storage access needed on Android 8–9. Tap to allow.</string>
+    <string name="background_setup_all_files_desc">Optional on Android 11+ to manage files outside Movies/Nova</string>
+    <string name="background_setup_status_ready">Ready</string>
+    <string name="background_setup_status_allow">Allow</string>
+    <string name="background_setup_status_optional">Optional</string>
+    <string name="background_setup_note_title">Private Vault is set up separately.</string>
+    <string name="background_setup_note_desc">Photo picker imports and PIN-locked encryption live inside Library → Vault whenever you choose to enable them. No broad library read permission is requested.</string>
+    <string name="background_setup_allow_cta">Allow permissions</string>
+    <string name="background_setup_skip_cta">Continue for now</string>
+    <string name="background_setup_battery_cta">Open battery settings</string>
+    <string name="background_setup_finish">Continue to NOVA</string>
+    <string name="background_setup_notifications_granted">Granted · notifications enabled</string>
+    <string name="background_setup_notifications_missing">Tap to allow notifications</string>
+    <string name="onboarding_eyebrow">First run setup</string>
+
+    <!-- Notification style -->
+    <string name="notification_style_title">Notifications</string>
+    <string name="notification_style_subtitle">Manage Android system notifications</string>
+    <string name="notification_progress">Progress notifications</string>
+    <string name="notification_progress_desc">Speed, ETA and pause/resume</string>
+    <string name="notification_completed">Download completed</string>
+    <string name="notification_completed_desc">Notify when a file is ready</string>
+    <string name="notification_failed">Download failed</string>
+    <string name="notification_failed_desc">Show errors and retry option</string>
+    <string name="notification_quiet">Quiet notifications</string>
+    <string name="notification_quiet_desc">Minimize sound and vibration</string>
+    <string name="notification_preview">Preview</string>
+    <string name="notification_preview_progress">Progress</string>
+    <string name="notification_preview_done">Done</string>
+    <string name="notification_preview_failed">Failed</string>
+    <string name="notification_note_title">Android controls notification layout</string>
+    <string name="notification_note_desc">NOVA supplies progress, actions and status. Final appearance depends on Android version and device theme.</string>
+
+    <!-- Notification panel design -->
+    <string name="notif_subtitle">Downloads</string>
+    <string name="notif_idle">Starting download…</string>
+    <string name="notif_done_title">Download complete</string>
+    <string name="notif_done_big">%1$s\n%2$s · saved on this device</string>
+    <string name="notif_failed_title">Download failed</string>
+    <string name="notif_failed_big">%1$s\n%2$s</string>
+    <string name="notif_failed_unknown">The transfer could not be completed</string>
+    <string name="notif_more">+%1$d more</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_retry">Retry</string>
+    <string name="notif_action_cancel">Cancel</string>
+    <string name="notif_action_open">Open</string>
+    <string name="notif_action_share">Share</string>
+
+    <!-- Download details -->
+    <string name="download_details_title">Download details</string>
+    <string name="download_details_downloading">Downloading</string>
+    <string name="download_details_paused">Paused</string>
+    <string name="download_details_completed">Completed</string>
+    <string name="download_details_failed">Failed</string>
+    <string name="download_details_queued">Queued</string>
+    <string name="download_details_progress_of">%1$s of %2$s</string>
+    <string name="download_details_speed">%1$s/s</string>
+    <string name="download_details_remaining">%1$s remaining</string>
+    <string name="download_details_location">Download location</string>
+    <string name="download_details_background_note">Download continues when you switch apps, subject to Android background limits.</string>
+    <string name="download_details_saved_note">File saved on this device. Open it any time from Library.</string>
+    <string name="download_details_missing">This download no longer exists.</string>
+
+    <!-- Share-in / clipboard grab -->
+    <string name="clipboard_grab_title">Link copied</string>
+    <string name="clipboard_grab_subtitle">Download it straight in NOVA?</string>
+    <string name="clipboard_grab_dismiss">Not now</string>
+
+    <!-- Link grab (paste a link → download, no page loaded) -->
+    <string name="link_grab_resolving">Grabbing link…</string>
+    <string name="link_grab_started">Download started</string>
+    <string name="link_grab_view">View</string>
+    <string name="link_grab_failed">Link unavailable (HTTP %1$d)</string>
+    <string name="link_grab_failed_hint">The server rejected this file. Open it in the browser instead.</string>
+    <string name="link_grab_offline">Couldn\'t reach this link</string>
+    <string name="link_grab_offline_hint">Check your connection and try again.</string>
+
+    <!-- Clear-data confirmation (was hardcoded English) -->
+    <string name="settings_clear_data_confirm_title">Clear browsing data?</string>
+    <string name="settings_clear_data_confirm_text">Cookies, history and cache will be removed from this device.</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_not_now">Not now</string>
+
+    <!-- Player -->
+
+    <!-- Splash -->
+    <string name="splash_logo_description">NOVA logo</string>
+    <string name="splash_tagline">Browse. Save. Enjoy.</string>
+    <string name="splash_footer">Made for effortless downloads</string>
+
+    <!-- Vault · audio extraction -->
+    <string name="library_extract_audio">Extract audio</string>
+    <string name="library_extract_busy">Extracting…</string>
+    <string name="library_extract_done">Audio saved to library</string>
+    <string name="library_extract_failed">No audio track could be extracted</string>
+    <string name="library_delete_failed">Could not delete the file. It is still on this device.</string>
+    <string name="library_convert_audio">Convert audio</string>
+    <string name="library_convert_dialog_title">Convert audio format</string>
+    <string name="library_convert_action">Convert</string>
+    <string name="library_convert_done">Converted audio saved to library</string>
+    <string name="library_convert_failed">Audio conversion failed</string>
+    <string name="library_burn_subtitles">Burn subtitles</string>
+    <string name="library_burn_subtitles_done">Subtitled video saved to library</string>
+    <string name="library_burn_subtitles_failed">Could not burn subtitles into video</string>
+    <string name="settings_open_source_licenses">Open-source &amp; codec notices</string>
+    <string name="settings_open_source_licenses_desc">FFmpegKit LGPL-3.0 (non-GPL), NewPipe &amp; fonts</string>
+    <string name="settings_open_source_licenses_body">NOVA includes dynamically linked LGPL-3.0 FFmpegKit libraries (dev.ffmpegkit-maintained:ffmpeg-kit-full:8.1.9, non-GPL codecs libmp3lame, libopus, libass, MediaCodec/mpeg4). Corresponding LGPL source code is offered at https://github.com/ffmpegkit-maintained/ffmpeg.\n\nSite extraction optionally uses NewPipeExtractor (GPL-3.0). Typography uses Google Sans &amp; Inter (SIL OFL 1.1).</string>
+
+    <!-- Download options sheet · stream metadata line -->
+    <string name="download_meta_join">%1$s · %2$s</string>
+
+    <!-- Consistency pass 2 · browser chrome -->
+    <string name="browser_back">Back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_reload">Reload</string>
+    <string name="browser_home">Home</string>
+    <string name="browser_tabs">Tabs</string>
+    <string name="browser_close_all">Close all</string>
+    <string name="browser_done">Done</string>
+    <string name="browser_history_empty">No history yet</string>
+    <string name="browser_close_tab">Close tab</string>
+    <string name="browser_fab_download">Download detected media</string>
+    <string name="browser_fab_waiting">No downloadable video detected</string>
+    <string name="browser_fab_play_video">Play the video you want to grab</string>
+    <string name="browser_play_to_grab_hint">Multiple videos found. Play the video you want, then tap Grab.</string>
+
+    <!-- Consistency pass 2 · player -->
+    <string name="player_delete_title">Delete file?</string>
+    <string name="player_delete_text">This removes the file from your library.</string>
+    <string name="player_meta_offline">Offline</string>
+
+    <!-- Consistency pass 2 · shared actions -->
+    <string name="action_download">Download</string>
+
+    <!-- Home · live transfer card -->
+    <string name="home_active_section">Continue downloading</string>
+    <string name="home_active_more">+%1$d more</string>
+    <string name="home_queued_count">%1$d queued</string>
+
+    <!-- UI revamp · Downloads dashboard -->
+    <string name="downloads_hero_stored">Stored</string>
+    <string name="downloads_cancel_title">Cancel download?</string>
+    <string name="downloads_cancel_text">This stops the transfer and removes it from the queue.</string>
+    <string name="downloads_remove_title">Remove download?</string>
+    <string name="downloads_remove_text">This removes the entry from the list.</string>
+    <string name="status_retry_wait">Waiting to retry</string>
+    <string name="status_canceled">Canceled</string>
+    <string name="action_keep">Keep</string>
+    <string name="action_save">Save</string>
+
+    <!-- UI revamp · Library editorial strip -->
+    <string name="library_stats">%1$d videos · %2$d audio files · %3$s</string>
+    <string name="library_all_files">All Files</string>
+    <string name="library_videos_count">Videos</string>
+    <string name="library_audio_count">Audio &amp; Music</string>
+    <string name="library_downloaded_media">Downloaded Media</string>
+    <string name="library_updated">Updated just now</string>
+    <string name="library_ready">Ready</string>
+    <string name="library_resume_at">Resume at %1$s</string>
+    <string name="library_sort">Sort: %1$s</string>
+    <string name="library_sort_recent">Recent</string>
+    <string name="library_sort_largest">Largest</string>
+    <string name="library_sort_name">Name</string>
+    <string name="library_view_grid">Grid view</string>
+    <string name="library_view_list">List view</string>
+
+    <!-- Download options sheet · format tiles -->
+    <string name="download_size_unknown">Size unavailable</string>
+    <string name="download_best">Best</string>
+    <!-- Section headers ("VIDEO · 3"): distinct from the library filters
+         (filter_videos/filter_audio) so tier wording stays sheet-scoped. -->
+    <string name="download_section_video">Video</string>
+    <string name="download_section_audio">Audio</string>
+<string name="download_quality_original">Original</string>
+<string name="download_size_inline">%1$s</string>
+    <string name="download_preflight_checking">Checking stream…</string>
+    <string name="download_preflight_drm">Protected stream (DRM). Cannot be downloaded.</string>
+    <string name="download_preflight_live">Live stream. Not supported for download.</string>
+    <string name="download_preflight_unsupported_encryption">Unsupported stream encryption</string>
+    <string name="download_preflight_malformed">Manifest is malformed or unreadable</string>
+    <string name="download_preflight_external_audio">Separate audio required but unavailable</string>
+    <string name="download_preflight_blocked">This format cannot be downloaded</string>
+    <!-- P1 · Player · play-before-download badge (no local file behind the item) -->
+    <string name="player_preview_badge">Preview · not downloaded</string>
+
+    <!-- Vault · biometric-locked private downloads (SnapTube Safe Box, re-designed) -->
+    <string name="vault_title">Vault</string>
+    <string name="vault_subtitle">Private downloads, hidden from every gallery</string>
+    <string name="vault_locked_title">Vault locked</string>
+    <string name="vault_locked_subtitle">Unlock with your fingerprint or screen lock</string>
+    <string name="vault_unlock">Unlock</string>
+    <string name="vault_no_lock_note">No screen lock is set on this device. Encrypted vault setup needs one, because the vault key is bound to your screen lock. Set one in Android settings. Files already in the vault from earlier versions stay readable.</string>
+    <string name="vault_open_security">Open security settings</string>
+    <string name="vault_go_downloads">Open Library</string>
+    <string name="vault_section">Private files</string>
+    <string name="vault_stats">%1$d items · %2$s</string>
+    <string name="vault_empty_title">Nothing in the vault yet</string>
+    <string name="vault_empty_subtitle">Keep private downloads out of your library.</string>
+    <string name="vault_move">Move to vault</string>
+    <string name="vault_busy">Moving to vault…</string>
+    <string name="vault_moved_done">Moved to vault</string>
+    <string name="vault_move_failed">Couldn\'t move to vault</string>
+    <string name="vault_restore_failed">Couldn\'t restore from vault</string>
+    <string name="vault_restore">Restore to library</string>
+    <string name="vault_delete_title">Delete from vault?</string>
+    <string name="vault_delete_text">This permanently removes the file from your device.</string>
+    <string name="vault_uninstall_warning">Uninstalling NOVA deletes the vault. Restore anything you need first.</string>
+    <string name="settings_vault_desc">Private downloads, hidden from galleries</string>
+
+    <!-- Vault B1 · encrypted vault setup, recovery, unlock and repair -->
+    <string name="vault_setup_title">Set up your vault</string>
+    <string name="vault_setup_subtitle">Vault files are encrypted with a key that only opens after your screen lock is confirmed.</string>
+    <string name="vault_setup_cta">Set up encrypted vault</string>
+    <string name="vault_setup_no_lock">Set a screen lock in Android settings first. The vault needs it to protect the encryption key.</string>
+    <string name="vault_setup_failed">Couldn\'t set up the vault. Try again.</string>
+    <string name="vault_setup_already">The vault is already set up.</string>
+    <string name="vault_keystore_failed">The device key is unavailable. Unlock your screen and try again.</string>
+    <string name="vault_broken_failed">The vault key file is damaged.</string>
+
+    <string name="vault_recovery_title">Save your recovery code</string>
+    <string name="vault_recovery_text">If your screen lock changes, this code is the only way back in. It is shown once and never stored.</string>
+    <string name="vault_recovery_saved">I saved the code</string>
+    <string name="vault_recovery_wrong">That code doesn\'t match this vault.</string>
+    <string name="vault_recovery_repaired">Vault reopened and your screen lock reconnected.</string>
+    <string name="vault_recovery_needed_title">Recovery code needed</string>
+    <string name="vault_recovery_needed_text">Your screen lock changed, so the device key no longer opens the vault. Enter the recovery code you saved at setup.</string>
+    <string name="vault_recovery_enter_title">Enter recovery code</string>
+    <string name="vault_recovery_enter_text">Enter the recovery code you saved at vault setup. Unlocking reconnects your screen lock to the vault.</string>
+    <string name="vault_recovery_input_label">Recovery code</string>
+    <string name="vault_recovery_hint">XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="vault_recovery_submit">Unlock with code</string>
+    <string name="vault_recovery_use_code">Use recovery code</string>
+    <string name="vault_recovery_cancel">Cancel</string>
+    <string name="vault_unlock_failed">Couldn\'t unlock the vault. Try again.</string>
+
+    <string name="vault_broken_title">Vault can\'t be opened</string>
+    <string name="vault_broken_text">The vault key file is damaged. Resetting deletes encrypted vault files and the items they hold. Files in the public library are untouched.</string>
+    <string name="vault_reset">Reset vault</string>
+    <string name="vault_reset_confirm_title">Reset the vault?</string>
+    <string name="vault_reset_confirm_text">This permanently deletes every encrypted vault file. This cannot be undone.</string>
+    <string name="vault_reset_done">Vault reset</string>
+    <string name="vault_reset_failed">Couldn\'t reset the vault. Try again.</string>
+
+    <string name="vault_migrating">Encrypting %1$d of %2$d…</string>
+    <string name="vault_migrating_title">Upgrading vault</string>
+    <string name="vault_migration_done">Vault upgraded</string>
+    <string name="vault_migration_failed">Some vault files could not be encrypted yet</string>
+    <string name="vault_unlock_to_move">Unlock the vault to finish moving this file</string>
+    <string name="vault_legacy_locked_subtitle">Unlock with your screen lock to view files saved before encryption.</string>
+    <string name="vault_lock_now">Lock vault</string>
+    <string name="vault_play">Play</string>
+    <string name="vault_upgrade_title">Encrypt this vault</string>
+    <string name="vault_upgrade_text">Existing private files stay readable. Set up encryption to protect them and every file you add later.</string>
+    <string name="vault_upgrade_cta">Set up encryption</string>
+    <string name="vault_upgrade_needs_lock">Set a screen lock first, then return here to encrypt the vault.</string>
+    <string name="vault_recovery_copy">Copy code</string>
+    <string name="vault_recovery_copied">Copied</string>
+    <string name="vault_recovery_manage">Manage recovery code</string>
+    <string name="vault_recovery_manager_title">Recovery code</string>
+    <string name="vault_recovery_manager_text">Check the code you saved, or replace it with a fresh one. Replacing does not re-encrypt your files, but the old code stops working immediately.</string>
+    <string name="vault_recovery_verify">Check code</string>
+    <string name="vault_recovery_verified">That code opens this vault.</string>
+    <string name="vault_recovery_check_failed">Could not check the code. Try again.</string>
+    <string name="vault_recovery_replace">Generate new code</string>
+    <string name="vault_recovery_replace_note">The new code is shown once. Save it before closing.</string>
+    <string name="vault_recovery_replaced">New recovery code created. The old code no longer works.</string>
+    <string name="vault_recovery_regenerate_failed">Could not replace the recovery code.</string>
+    <string name="vault_recovery_manager_close">Close</string>
+    <string name="vault_recovery_type_hint">Type the code to confirm you saved it</string>
+    <string name="vault_recovery_type_label">Type it back</string>
+
+    <!-- Vault · 6-digit PIN lock system -->
+    <string name="vault_pin_setup_subtitle">Protect your vault with a 6-digit PIN backed by hardware encryption. Works even if your phone has no screen lock.</string>
+    <string name="vault_pin_setup_cta">Set 6-digit PIN</string>
+    <string name="vault_pin_step_label">Step %1$d of %2$d</string>
+    <string name="vault_pin_create_title">Create a 6-digit PIN</string>
+    <string name="vault_pin_create_subtitle">Enter 6 digits to lock your private files.</string>
+    <string name="vault_pin_confirm_title">Confirm your PIN</string>
+    <string name="vault_pin_confirm_subtitle">Re-enter the same 6-digit PIN to finish setup.</string>
+    <string name="vault_pin_mismatch">PINs didn\'t match. Choose a 6-digit PIN again.</string>
+    <string name="vault_pin_unlock_title">Unlock Vault</string>
+    <string name="vault_pin_unlock_subtitle">Enter your 6-digit PIN</string>
+    <string name="vault_pin_verifying">Unlocking…</string>
+    <string name="vault_pin_wrong">Wrong PIN. Try again.</string>
+    <string name="vault_pin_locked_out">Too many wrong PINs. Try again in %1$s.</string>
+    <string name="vault_pin_invalid">Enter exactly 6 digits.</string>
+    <string name="vault_pin_forgot">Forgot PIN? Use recovery code</string>
+    <string name="vault_pin_clear">Clear</string>
+    <string name="vault_pin_backspace">Delete digit</string>
+    <string name="vault_pin_digit_cd">Digit %1$d</string>
+    <string name="vault_pin_dots_cd">%1$d of 6 digits entered</string>
+    <string name="vault_pin_reset_title">Reset PIN with recovery code</string>
+    <string name="vault_pin_reset_text">Enter the recovery code you saved at setup, then choose a new 6-digit PIN.</string>
+    <string name="vault_pin_new_label">New 6-digit PIN</string>
+    <string name="vault_pin_confirm_label">Confirm new PIN</string>
+    <string name="vault_pin_reset_submit">Reset PIN &amp; unlock</string>
+    <string name="vault_pin_reset_done">New 6-digit PIN set and vault unlocked.</string>
+    <string name="vault_pin_field_mismatch">The two PINs must match.</string>
+    <string name="vault_pin_change_title">Change 6-digit PIN</string>
+    <string name="vault_pin_change_action">Change PIN</string>
+    <string name="vault_pin_current_label">Current 6-digit PIN</string>
+    <string name="vault_pin_change_submit">Save new PIN</string>
+    <string name="vault_pin_changed">6-digit PIN updated.</string>
+    <string name="vault_pin_upgrade_v1">Switch to 6-digit PIN</string>
+    <string name="vault_pin_upgrade_v1_note">Replace device-credential unlock with a 6-digit PIN that also works when the system lock changes.</string>
+    <string name="vault_pin_security_title">Vault security</string>
+    <string name="vault_pin_security_text">Manage your 6-digit PIN or check your backup recovery code.</string>
+    <string name="vault_pin_regenerate_title">Confirm 6-digit PIN</string>
+    <string name="vault_pin_regenerate_text">Enter your current 6-digit PIN to generate a new recovery code.</string>
+    <string name="vault_pin_recovery_text">Keep this recovery code safe. If you forget your 6-digit PIN or reset Android keys, it is the only way back in.</string>
+    <string name="vault_pin_escalated_lock">Too many wrong PIN tries. Unlock with System Lock or your recovery code to set a new PIN.</string>
+    <string name="vault_l1_unlock_action">Unlock with System Lock</string>
+    <string name="vault_l1_unavailable">System Lock could not unlock the vault. Use your recovery code instead.</string>
+    <string name="vault_l1_attached">System Lock recovery (L1) enabled.</string>
+    <string name="vault_l1_needs_credential">Confirm your phone lock first, then enter your PIN.</string>
+    <string name="vault_l1_security_title">System Lock recovery (L1)</string>
+    <string name="vault_l1_enabled_note">Enabled: if you forget your PIN, confirming your phone lock lets you set a new PIN.</string>
+    <string name="vault_l1_available_note">Link your phone screen lock as a parallel recovery slot for forgotten PINs.</string>
+    <string name="vault_l1_add_action">Enable System Lock recovery</string>
+    <string name="vault_l1_no_screen_lock">Set a screen lock in Android Settings to enable System Lock recovery.</string>
+    <string name="vault_l1_reset_title">Reset PIN with System Lock</string>
+    <string name="vault_l1_reset_text">Choose a new 6-digit PIN for your vault.</string>
+    <string name="vault_l1_attach_pin_title">Confirm Vault PIN</string>
+    <string name="vault_l1_attach_pin_text">Enter your current 6-digit PIN to link System Lock recovery (L1).</string>
+    <string name="vault_backup_security_title">Encrypted backup (L3)</string>
+    <string name="vault_backup_security_note">Export a zero-knowledge .novabak file to Drive or files. Restore it later with your recovery code.</string>
+    <string name="vault_backup_export_action">Export encrypted backup</string>
+    <string name="vault_backup_export_pin_title">Confirm PIN to export backup</string>
+    <string name="vault_backup_export_pin_text">Enter your 6-digit PIN to export encrypted vault files to the chosen location.</string>
+    <string name="vault_backup_export_confirm">Export backup</string>
+    <string name="vault_backup_export_done">Encrypted vault backup saved.</string>
+    <string name="vault_backup_export_failed">Could not export encrypted backup.</string>
+    <string name="vault_backup_restore_action">Restore encrypted backup</string>
+    <string name="vault_backup_restore_title">Restore encrypted backup</string>
+    <string name="vault_backup_restore_text">Enter your recovery code and choose a new 6-digit PIN for this device.</string>
+    <string name="vault_backup_restore_submit">Restore vault</string>
+    <string name="vault_backup_restore_done">Vault restored from encrypted backup.</string>
+    <string name="vault_backup_corrupt">This file is damaged or not a valid NOVA backup.</string>
+    <string name="vault_backup_restore_failed">Could not restore encrypted backup.</string>
+    <string name="vault_gallery_add">Add from Gallery</string>
+    <string name="vault_gallery_imported">Added to Vault. Original Gallery files remain untouched.</string>
+    <string name="vault_gallery_partial">Added items to Vault; skipped unreadable files.</string>
+    <string name="vault_gallery_import_failed">Could not add selected items to Vault.</string>
+    <string name="vault_gallery_import_progress_title">Encrypting into Vault</string>
+    <string name="vault_gallery_import_item_count">Item %1$d of %2$d</string>
+    <string name="vault_gallery_import_bytes">%1$s / %2$s</string>
+    <string name="vault_gallery_import_summary">Added: %1$d · Skipped duplicates: %2$d · Failed: %3$d</string>
+    <string name="vault_gallery_result_title">Gallery import complete</string>
+    <string name="vault_gallery_result_canceled_title">Import canceled</string>
+    <string name="vault_gallery_status_added">Added</string>
+    <string name="vault_gallery_status_duplicate">Duplicate skipped</string>
+    <string name="vault_gallery_status_failed">Failed</string>
+    <string name="vault_gallery_status_canceled">Canceled</string>
+    <string name="vault_gallery_space_title">Not enough free storage</string>
+    <string name="vault_gallery_space_body">This selection needs %1$s free, but only %2$s is available. Free up space and try again.</string>
+    <string name="vault_gallery_delete_prompt">Delete original local copies from your phone now? Only verified items are included.</string>
+    <string name="vault_gallery_google_photos_note">If Google Photos backup is enabled, deleting local files does not remove backed-up cloud copies in Google Photos.</string>
+    <string name="vault_gallery_delete_originals">Delete originals</string>
+    <string name="vault_gallery_keep_originals">Keep originals</string>
+    <string name="vault_gallery_delete_done">Original local copies deleted. If Google Photos backup is on, remove cloud copies in Google Photos.</string>
+    <string name="vault_gallery_delete_kept">Originals kept in Gallery. Your Vault copies remain safe.</string>
+    <string name="vault_gallery_delete_partial">Originals updated: deleted %1$d, kept %2$d.</string>
+    <string name="vault_gallery_manual_delete_title">Delete originals in Gallery</string>
+    <string name="vault_gallery_manual_delete_body">System delete is unavailable for these Photo Picker items. Open your Gallery or Photos app to remove the originals.\n\nIf Google Photos backup is turned on, deleting local files will not remove backed-up cloud copies in Google Photos.</string>
+    <string name="vault_gallery_close">Close</string>
+    <string name="vault_image_open_failed">Could not decrypt photo.</string>
+    <string name="vault_image_preview_close">Close photo</string>
+    <string name="vault_image_label">Photo</string>
+    <string name="vault_view">View photo</string>
+
+    <!-- Screen audit · live fixes: single headers + honest new-tab history -->
+    <string name="history_section_title">Recent history</string>
+    <string name="browser_history_new_tab_empty">Pages you visit appear here</string>
+
+    <!-- UI/UX audit fixes · player (one play control, one title, honest time) -->
+    <string name="action_rename">Rename</string>
+    <string name="player_meta_line">%1$s · %2$s</string>
+    <string name="player_queue_meta">%1$s · %2$s</string>
+    <string name="player_time_elapsed_duration">%1$s · %2$s</string>
+    <string name="player_time_zero">0:00</string>
+
+    <!-- Redesigned tile sheet: the tile title already carries format+quality. -->
+    <string name="download_cta_title">Download %1$s</string>
+    <string name="download_cta_title_size">Download %1$s · %2$s</string>
+    <string name="download_tier_mp3">Classic MP3</string>
+    <string name="download_tier_m4a">Fast M4A</string>
+    <string name="download_tier_opus">HQ Opus</string>
+    <string name="download_tier_flac">Lossless FLAC</string>
+    <string name="download_tier_ogg">Ogg Audio</string>
+    <string name="download_tier_hls">HLS (%1$dp)</string>
+    <string name="download_tier_hls_plain">HLS stream</string>
+    <string name="download_tier_dash">DASH (%1$dp)</string>
+    <string name="download_tier_dash_plain">DASH stream</string>
+    <string name="download_tier_full_hd">Full HD (%1$dp)</string>
+    <string name="download_tier_high">High quality (%1$dp)</string>
+    <string name="download_tier_normal">Normal (%1$dp)</string>
+    <string name="download_tier_fast">Fast (%1$dp)</string>
+
+    <!-- UI Deep Audit 2026-11-22 · plural fixes (call sites migrate to R.plurals.*) -->
+    <plurals name="home_files_count">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+    <plurals name="vault_item_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="vault_pin_attempts_remaining">
+        <item quantity="one">Wrong PIN. %1$d attempt left before a wait.</item>
+        <item quantity="other">Wrong PIN. %1$d attempts left before a wait.</item>
+    </plurals>
+    <plurals name="simultaneous_downloads_count">
+        <item quantity="one">%1$d simultaneous download</item>
+        <item quantity="other">%1$d simultaneous downloads</item>
+    </plurals>
+
+    <!-- UI Deep Audit 2026-11-22 · state copy -->
+    <string name="search_no_results">No results for \"%1$s\"</string>
+    <string name="player_empty_title">Nothing to play</string>
+    <string name="player_empty_subtitle">Pick a file from Library, or preview a stream before downloading.</string>
+    <string name="quality_original">Original</string>
+    <string name="label_media">Media</string>
+    <string name="tabs_cd">%1$d open tabs</string>
+    <string name="progress_percent">%1$d%%</string>
+    <string name="download_failed_generic">Download failed</string>
+    <string name="download_failed_details">Technical details</string>
+    <string name="notif_channel_downloads_name">Downloads</string>
+    <string name="notif_channel_downloads_desc">Download progress and controls</string>
+    <string name="notif_channel_completed_name">Completed downloads</string>
+    <string name="notif_channel_completed_desc">Finished download alerts</string>
+    <string name="notif_channel_failed_name">Failed downloads</string>
+    <string name="notif_channel_failed_desc">Errors and retry prompts</string>
+    <string name="download_in_progress">Download in progress</string>
+    <string name="notif_progress_text">%1$s · %2$s</string>
+
+    <!-- UI Deep Audit 2026-11-22 · stream role labels (sheet row titles) -->
+    <string name="stream_hls">HLS stream</string>
+    <string name="stream_dash">DASH manifest</string>
+    <string name="stream_video_audio">Video + audio</string>
+    <string name="stream_video_only">Video only</string>
+    <string name="stream_direct">Direct file</string>
+    <string name="stream_audio">Audio</string>
+
+    <!-- UI Deep Audit 2026-11-22 · time copy (Formatters migration) -->
+    <string name="time_left_now">0s left</string>
+    <string name="time_left_s">%1$ds left</string>
+    <string name="time_left_ms">%1$dm %2$ds left</string>
+    <string name="time_left_hms">%1$dh %2$dm %3$ds left</string>
+    <string name="day_today">Today</string>
+    <string name="day_yesterday">Yesterday</string>
+
+    <!-- UI patches 2026-11-22 · browser / grab / sheet / theme -->
+    <string name="recent_searches_title">Recent searches</string>
+    <string name="recent_searches_clear">Clear recent searches</string>
+    <string name="recent_searches_empty">No recent searches yet</string>
+    <string name="clipboard_link_title">Link you copied</string>
+    <string name="clipboard_link_cd">Open copied link</string>
+    <string name="quality_badge_low">Low</string>
+    <string name="quality_badge_estimate">est.</string>
+    <string name="download_bar_detected">Video detected</string>
+    <string name="download_bar_open">Open</string>
+    <string name="refresh_page">Refresh page</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled_desc">True black background to save battery on OLED screens</string>
+    <string name="browser_blob_stream">Blob/MSE stream</string>
+    <string name="browser_recording_hint">Play the media, then record this tab</string>
+    <string name="browser_recording_active">Recording to NOVA Library…</string>
+    <string name="browser_start_recording">Record</string>
+    <string name="browser_stop_recording">Stop</string>
+    <string name="download_output_title">Output</string>
+    <string name="download_output_original">Original</string>
+    <string name="download_output_compatible">Compatible MP4</string>
+    <string name="download_output_efficient">Smaller HEVC</string>
+    <string name="download_output_audio">Audio M4A</string>
+    <string name="download_output_mp3">Audio MP3</string>
+    <string name="download_output_opus">Audio Opus</string>
+    <string name="download_output_help">Original keeps the source track; audio profiles re-encode.</string>
+    <string name="download_output_no_reencode">No re-encode</string>
+    <string name="download_format_audio_copy">Audio copy</string>
+    <string name="download_cta_convert_audio">Download &amp; convert to M4A</string>
+    <string name="download_cta_convert_mp3">Download &amp; convert to MP3</string>
+    <string name="download_cta_convert_opus">Download &amp; convert to Opus</string>
+    <string name="download_cta_burn_subtitles">Download &amp; burn subtitles</string>
+    <string name="download_cta_convert_compatible">Download &amp; convert to compatible MP4</string>
+    <string name="download_cta_convert_efficient">Download &amp; convert to smaller HEVC MP4</string>
+    <string name="download_bitrate_title">Audio bitrate</string>
+    <string name="download_bitrate_auto">Auto</string>
+    <string name="download_bitrate_vbr_v0">VBR V0 (~245k)</string>
+    <string name="download_bitrate_vbr_v2">VBR V2 (~190k)</string>
+    <string name="download_bitrate_kbps">%1$d kbps</string>
+    <string name="download_bitrate_source_note">Source: %1$d kbps</string>
+    <string name="download_bitrate_upscale_note">Source is %1$d kbps. Encoding at %2$d kbps adds no audio detail.</string>
+    <string name="download_subtitles_sidecar">Save sidecar</string>
+    <string name="download_subtitles_burn">Burn into video</string>
+    <string name="status_converting">Converting…</string>
+    <string name="browser_find_matches">%1$d/%2$d</string>
+    <string name="download_subtitles_title">Subtitles</string>
+    <string name="download_subtitles_none">None</string>
+    <string name="playlist_sheet_tracks">%1$d tracks</string>
+    <string name="playlist_select_all">Select all</string>
+    <string name="playlist_clear_all">Clear</string>
+    <string name="playlist_queue_selected">Queue selected (%1$d)</string>
+    <string name="settings_storage_choose">Choose download folder</string>
+    <string name="settings_storage_choose_desc">Pick a folder on shared storage or SD card</string>
+    <string name="settings_storage_reset">Reset to default Nova folders</string>
+    <string name="settings_storage_custom_active">Custom folder selected</string>
+    <string name="settings_storage_picker_unavailable">Folder picker is unavailable on this device</string>
+    <string name="browser_private_session">Private session</string>
+    <string name="browser_private_session_desc">Skip browser history and clear cookies when leaving private mode</string>
+    <string name="browser_private_banner">Private session · history &amp; cookies not kept</string>
+
+    <!-- UI/UX Upgrade Sprint · Mini-player, Playlist batch, Downloads stepper, Library multi-select -->
+    <string name="mini_player_open_cd">Open player</string>
+    <string name="mini_player_play_cd">Play</string>
+    <string name="mini_player_pause_cd">Pause</string>
+    <string name="mini_player_dismiss_cd">Close mini player</string>
+    <string name="playlist_filter_hint">Filter tracks by title or artist</string>
+    <string name="playlist_filter_clear">Clear track filter</string>
+    <string name="playlist_filtered_empty">No matching tracks</string>
+    <string name="playlist_output_title">Batch format</string>
+    <string name="downloads_step_fetch">Download</string>
+    <string name="downloads_step_process">Process</string>
+    <string name="downloads_step_save">Save</string>
+    <string name="downloads_details_empty">Select a transfer to view details</string>
+    <string name="library_selected_count">%1$d selected</string>
+    <string name="library_select_cancel_cd">Exit selection</string>
+    <string name="library_action_convert_mp3">Convert to MP3</string>
+    <string name="library_action_vault_move">Move to Vault</string>
+    <string name="library_action_delete_selected">Delete</string>
+    <string name="library_delete_selected_title">Delete %1$d items?</string>
+    <string name="library_delete_selected_body">This deletes the selected files from Nova and your device storage.</string>
+    <string name="library_details_empty">Select a file to view details and quick actions</string>
+    <string name="browser_media_pill_ready">Download (%1$d)</string>
+    <string name="browser_media_pill_cd">Open download options (%1$d streams found)</string>
+    <string name="home_source_detected">Detected: %1$s</string>
+    <string name="home_source_clipboard_tag">Copied %1$s link ready</string>
+    <string name="home_source_spotify">Spotify</string>
+    <string name="home_source_jiosaavn">JioSaavn</string>
+    <string name="home_source_youtube_music">YouTube Music</string>
+    <string name="home_source_youtube">YouTube</string>
+    <string name="home_source_stream">Media stream</string>
+    <string name="settings_health_ready">Ready</string>
+    <string name="settings_health_update">Update</string>
+    <string name="settings_health_checking">Checking</string>
+    <string name="player_audio_badge">AUDIO</string>
+</resources>

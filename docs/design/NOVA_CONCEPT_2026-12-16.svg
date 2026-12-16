@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1576 956" width="1576" height="956" role="img" aria-labelledby="title desc"><title id="title">NOVA · Proposed Android screens</title><desc id="desc">Four independent design examples with fictional data. Home, download options, a transfer waiting for Wi-Fi and a public restore confirmation.</desc><g font-family="Segoe UI, Arial, sans-serif"><rect x="0" y="0" width="1576" height="956" rx="0" fill="#F7F7F3" stroke="none"/><text x="40" y="61" font-size="35" font-weight="700" fill="#11140A" text-anchor="start">NOVA   /   From link to saved file</text><text x="1536" y="57" font-size="17" font-weight="500" fill="#51594D" text-anchor="end">Design proposal   ·   Illustrative data   ·   16 Dec 2026</text><rect x="40" y="88" width="1496" height="1" rx="0" fill="#CDD1C8" stroke="none"/><g transform="translate(38 118)">
+<rect x="0" y="0" width="360" height="732" rx="28" fill="#0F1113" stroke="none"/><text x="23" y="26" font-size="13" font-weight="600" fill="#EDEFF1" text-anchor="start">9:41</text><g transform="translate(279 8)">
+<path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M9 16Q12 13 15 16M12 19v1" fill="none" stroke="#EDEFF1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="314" y="14" width="20" height="11" rx="3" fill="none" stroke="#EDEFF1"/><rect x="316" y="16" width="14" height="7" rx="1" fill="#EDEFF1" stroke="none"/><rect x="336" y="17" width="2" height="5" rx="1" fill="#EDEFF1" stroke="none"/><text x="20" y="88" font-size="33" font-weight="750" fill="#EDEFF1" text-anchor="start">NOVA</text><text x="20" y="160" font-size="30" font-weight="700" fill="#EDEFF1" text-anchor="start">Save a link</text><text x="20" y="190" font-size="16" font-weight="400" fill="#A3AAB3" text-anchor="start">Choose a format before downloading.</text><rect x="20" y="216" width="320" height="62" rx="16" fill="#20242A" stroke="#677480"/><g transform="translate(37 235)">
+<path d="M8 5H4V21H20V5H16M8 3H16V7H8ZM8 12H16M8 16H14" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="74" y="253" font-size="16" font-weight="400" fill="#A3AAB3" text-anchor="start">Paste a link or search</text><rect x="20" y="292" width="320" height="52" rx="26" fill="#CEEB48" stroke="none"/><text x="180" y="324" font-size="16" font-weight="650" fill="#11140A" text-anchor="middle">Paste link</text><g transform="translate(267 306)">
+<path d="M4 12H20M13 5L20 12L13 19" fill="none" stroke="#11140A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(28 377)">
+<path d="M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0 M2 12H22 M12 2C6 7 6 17 12 22C18 17 18 7 12 2Z" fill="none" stroke="#EDEFF1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="65" y="395" font-size="16" font-weight="550" fill="#EDEFF1" text-anchor="start">Browse websites</text><g transform="translate(306 377)">
+<path d="M9 6L15 12L9 18" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="20" y="427" width="320" height="1" rx="0" fill="#33393F" stroke="none"/><text x="20" y="470" font-size="18" font-weight="650" fill="#EDEFF1" text-anchor="start">Latest transfer</text><text x="20" y="512" font-size="17" font-weight="600" fill="#EDEFF1" text-anchor="start">City walks</text><text x="340" y="512" font-size="14" font-weight="550" fill="#F5B94A" text-anchor="end">Paused</text><rect x="20" y="531" width="320" height="5" rx="2.5" fill="#33393F" stroke="none"/><rect x="20" y="531" width="126" height="5" rx="2.5" fill="#F5B94A" stroke="none"/><text x="20" y="566" font-size="14" font-weight="400" fill="#A3AAB3" text-anchor="start">18 of 46 MB</text><text x="340" y="566" font-size="14" font-weight="600" fill="#EDEFF1" text-anchor="end">View downloads</text><rect x="0" y="630" width="360" height="79" rx="0" fill="#171A1D" stroke="none"/><rect x="13" y="637" width="50" height="30" rx="15" fill="#CEEB48" stroke="none"/><g transform="translate(26 640)">
+<path d="M3 10L12 3L21 10V21H15V14H9V21H3Z" fill="none" stroke="#11140A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="38" y="685" font-size="12" font-weight="700" fill="#EDEFF1" text-anchor="middle">Home</text><g transform="translate(93 640)">
+<path d="M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0 M2 12H22 M12 2C6 7 6 17 12 22C18 17 18 7 12 2Z" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="105" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Browser</text><g transform="translate(168 640)">
+<path d="M12 3V16M6 10L12 16L18 10M4 17V21H20V17" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="180" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Downloads</text><g transform="translate(243 640)">
+<path d="M6 3H22V17H6ZM2 7V21H18 M12 7L17 10L12 13Z" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="255" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Library</text><g transform="translate(310 640)">
+<path d="M3 7H8M12 7H21M3 17H12M16 17H21M12 7a2 2 0 1 1-4 0a2 2 0 1 1 4 0M16 17a2 2 0 1 1-4 0a2 2 0 1 1 4 0" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="322" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Settings</text><rect x="127" y="718" width="106" height="4" rx="2" fill="#EDEFF1" stroke="none"/><text x="1" y="779" font-size="21" font-weight="700" fill="#11140A" text-anchor="start">Start with a link</text><text x="1" y="806" font-size="15" font-weight="400" fill="#51594D" text-anchor="start">Keep paste and search easy to reach.</text>
+</g>
+<g transform="translate(418 118)">
+<rect x="0" y="0" width="360" height="732" rx="28" fill="#0F1113" stroke="none"/><text x="23" y="26" font-size="13" font-weight="600" fill="#EDEFF1" text-anchor="start">9:41</text><g transform="translate(279 8)">
+<path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M9 16Q12 13 15 16M12 19v1" fill="none" stroke="#EDEFF1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="314" y="14" width="20" height="11" rx="3" fill="none" stroke="#EDEFF1"/><rect x="316" y="16" width="14" height="7" rx="1" fill="#EDEFF1" stroke="none"/><rect x="336" y="17" width="2" height="5" rx="1" fill="#EDEFF1" stroke="none"/><text x="20" y="77" font-size="25" font-weight="700" fill="#A3AAB3" text-anchor="start">NOVA</text><rect x="0" y="102" width="360" height="630" rx="28" fill="#171A1D" stroke="none"/><rect x="158" y="114" width="44" height="4" rx="2" fill="#69747C" stroke="none"/><text x="20" y="162" font-size="24" font-weight="700" fill="#EDEFF1" text-anchor="start">Coast by train</text><text x="20" y="186" font-size="14" font-weight="400" fill="#A3AAB3" text-anchor="start">example.org</text><g transform="translate(248 150)">
+<path d="M6 4L19 12L6 20Z" fill="none" stroke="#EDEFF1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="278" y="167" font-size="14" font-weight="600" fill="#EDEFF1" text-anchor="start">Preview</text><rect x="20" y="216" width="320" height="50" rx="25" fill="#20242A" stroke="none"/><rect x="23" y="219" width="156" height="44" rx="22" fill="#EDEFF1" stroke="none"/><text x="101" y="247" font-size="15" font-weight="650" fill="#0F1113" text-anchor="middle">Video</text><text x="259" y="247" font-size="15" font-weight="600" fill="#A3AAB3" text-anchor="middle">Audio</text><text x="20" y="307" font-size="18" font-weight="650" fill="#EDEFF1" text-anchor="start">Quality</text><circle cx="36" cy="344" r="10" fill="none" stroke="#CEEB48" stroke-width="1.6"/><circle cx="36" cy="344" r="5" fill="#CEEB48" stroke="none" stroke-width="1.6"/><text x="60" y="350" font-size="16" font-weight="600" fill="#EDEFF1" text-anchor="start">1080p  ·  MP4</text><text x="340" y="350" font-size="15" font-weight="400" fill="#A3AAB3" text-anchor="end">~84 MB</text><rect x="20" y="372" width="320" height="1" rx="0" fill="#33393F" stroke="none"/><circle cx="36" cy="400" r="10" fill="none" stroke="#A3AAB3" stroke-width="1.6"/><text x="60" y="406" font-size="16" font-weight="400" fill="#EDEFF1" text-anchor="start">720p  ·  MP4</text><text x="340" y="406" font-size="15" font-weight="400" fill="#A3AAB3" text-anchor="end">~46 MB</text><rect x="20" y="428" width="320" height="1" rx="0" fill="#33393F" stroke="none"/><text x="20" y="471" font-size="16" font-weight="600" fill="#EDEFF1" text-anchor="start">More options</text><g transform="translate(311 453)">
+<path d="M9 6L15 12L9 18" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="20" y="497" font-size="14" font-weight="400" fill="#A3AAB3" text-anchor="start">Original format, no subtitles</text><rect x="20" y="533" width="320" height="1" rx="0" fill="#33393F" stroke="none"/><text x="20" y="572" font-size="16" font-weight="650" fill="#EDEFF1" text-anchor="start">Movies/Nova</text><text x="20" y="596" font-size="15" font-weight="400" fill="#A3AAB3" text-anchor="start">Visible in Gallery</text><rect x="20" y="633" width="320" height="52" rx="26" fill="#CEEB48" stroke="none"/><text x="180" y="665" font-size="16" font-weight="650" fill="#11140A" text-anchor="middle">Download MP4 · ~84 MB</text><rect x="127" y="718" width="106" height="4" rx="2" fill="#EDEFF1" stroke="none"/><text x="1" y="779" font-size="21" font-weight="700" fill="#11140A" text-anchor="start">Review the file</text><text x="1" y="806" font-size="15" font-weight="400" fill="#51594D" text-anchor="start">Show the output and where it will appear.</text>
+</g>
+<g transform="translate(798 118)">
+<rect x="0" y="0" width="360" height="732" rx="28" fill="#0F1113" stroke="none"/><text x="23" y="26" font-size="13" font-weight="600" fill="#EDEFF1" text-anchor="start">9:41</text><g transform="translate(279 8)">
+<path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M9 16Q12 13 15 16M12 19v1" fill="none" stroke="#EDEFF1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="314" y="14" width="20" height="11" rx="3" fill="none" stroke="#EDEFF1"/><rect x="316" y="16" width="14" height="7" rx="1" fill="#EDEFF1" stroke="none"/><rect x="336" y="17" width="2" height="5" rx="1" fill="#EDEFF1" stroke="none"/><text x="20" y="87" font-size="29" font-weight="700" fill="#EDEFF1" text-anchor="start">Downloads</text><text x="340" y="85" font-size="13" font-weight="500" fill="#A3AAB3" text-anchor="end">18.7 GB free</text><rect x="20" y="118" width="320" height="50" rx="25" fill="#20242A" stroke="none"/><rect x="23" y="121" width="156" height="44" rx="22" fill="#EDEFF1" stroke="none"/><text x="101" y="149" font-size="15" font-weight="650" fill="#0F1113" text-anchor="middle">In progress  2</text><text x="259" y="149" font-size="15" font-weight="600" fill="#A3AAB3" text-anchor="middle">Done  10</text><text x="20" y="214" font-size="19" font-weight="650" fill="#EDEFF1" text-anchor="start">Coast by train</text><g transform="translate(304 195)">
+<path d="M8 5V19M16 5V19" fill="none" stroke="#EDEFF1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="20" y="235" width="320" height="6" rx="3" fill="#33393F" stroke="none"/><rect x="20" y="235" width="176" height="6" rx="3" fill="#CEEB48" stroke="none"/><text x="20" y="271" font-size="14" font-weight="400" fill="#A3AAB3" text-anchor="start">46 of 84 MB  ·  2.4 MB/s</text><text x="340" y="271" font-size="15" font-weight="650" fill="#EDEFF1" text-anchor="end">55%</text><rect x="20" y="303" width="320" height="1" rx="0" fill="#33393F" stroke="none"/><text x="20" y="349" font-size="19" font-weight="650" fill="#EDEFF1" text-anchor="start">City walks</text><g transform="translate(305 331)">
+<path d="M9 6L15 12L9 18" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(20 371)">
+<path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M9 16Q12 13 15 16M12 19v1" fill="none" stroke="#F5B94A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="55" y="389" font-size="16" font-weight="600" fill="#F5B94A" text-anchor="start">Waiting for Wi-Fi</text><text x="20" y="419" font-size="14" font-weight="400" fill="#A3AAB3" text-anchor="start">18 of 46 MB saved</text><text x="20" y="446" font-size="15" font-weight="400" fill="#A3AAB3" text-anchor="start">Resumes when Wi-Fi reconnects.</text><rect x="20" y="471" width="152" height="52" rx="26" fill="#20242A" stroke="none"/><text x="96" y="503" font-size="16" font-weight="650" fill="#EDEFF1" text-anchor="middle">Wi-Fi settings</text><rect x="0" y="630" width="360" height="79" rx="0" fill="#171A1D" stroke="none"/><g transform="translate(26 640)">
+<path d="M3 10L12 3L21 10V21H15V14H9V21H3Z" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="38" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Home</text><g transform="translate(93 640)">
+<path d="M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0 M2 12H22 M12 2C6 7 6 17 12 22C18 17 18 7 12 2Z" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="105" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Browser</text><rect x="155" y="637" width="50" height="30" rx="15" fill="#CEEB48" stroke="none"/><g transform="translate(168 640)">
+<path d="M12 3V16M6 10L12 16L18 10M4 17V21H20V17" fill="none" stroke="#11140A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="180" y="685" font-size="12" font-weight="700" fill="#EDEFF1" text-anchor="middle">Downloads</text><g transform="translate(243 640)">
+<path d="M6 3H22V17H6ZM2 7V21H18 M12 7L17 10L12 13Z" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="255" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Library</text><g transform="translate(310 640)">
+<path d="M3 7H8M12 7H21M3 17H12M16 17H21M12 7a2 2 0 1 1-4 0a2 2 0 1 1 4 0M16 17a2 2 0 1 1-4 0a2 2 0 1 1 4 0" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="322" y="685" font-size="12" font-weight="500" fill="#A3AAB3" text-anchor="middle">Settings</text><rect x="127" y="718" width="106" height="4" rx="2" fill="#EDEFF1" stroke="none"/><text x="1" y="779" font-size="21" font-weight="700" fill="#11140A" text-anchor="start">Follow the transfer</text><text x="1" y="806" font-size="15" font-weight="400" fill="#51594D" text-anchor="start">Put the next action beside the reason.</text>
+</g>
+<g transform="translate(1178 118)">
+<rect x="0" y="0" width="360" height="732" rx="28" fill="#0F1113" stroke="none"/><text x="23" y="26" font-size="13" font-weight="600" fill="#EDEFF1" text-anchor="start">9:41</text><g transform="translate(279 8)">
+<path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M9 16Q12 13 15 16M12 19v1" fill="none" stroke="#EDEFF1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="314" y="14" width="20" height="11" rx="3" fill="none" stroke="#EDEFF1"/><rect x="316" y="16" width="14" height="7" rx="1" fill="#EDEFF1" stroke="none"/><rect x="336" y="17" width="2" height="5" rx="1" fill="#EDEFF1" stroke="none"/><g transform="translate(19 62)">
+<path d="M20 12H4M11 5L4 12L11 19" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="63" y="83" font-size="26" font-weight="700" fill="#A3AAB3" text-anchor="start">Vault</text><g transform="translate(304 62)">
+<path d="M5 10H19V21H5ZM8 10V7a4 4 0 0 1 8 0v3M12 14V17" fill="none" stroke="#A3AAB3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="151" width="328" height="436" rx="24" fill="#171A1D" stroke="#33393F"/><g transform="translate(43 182)">
+<path d="M5 10H19V21H5ZM8 10V7a4 4 0 0 1 8 0M12 14V17" fill="none" stroke="#F5B94A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="40" y="249" font-size="24" font-weight="650" fill="#EDEFF1" text-anchor="start">Restore 1 video</text><text x="40" y="279" font-size="24" font-weight="650" fill="#EDEFF1" text-anchor="start">to public storage?</text><text x="40" y="326" font-size="16" font-weight="400" fill="#EDEFF1" text-anchor="start">NOVA will move the video out of</text><text x="40" y="350" font-size="16" font-weight="400" fill="#EDEFF1" text-anchor="start">Vault and into Movies/Nova.</text><text x="40" y="390" font-size="15" font-weight="400" fill="#A3AAB3" text-anchor="start">Gallery and other apps with media</text><text x="40" y="413" font-size="15" font-weight="400" fill="#A3AAB3" text-anchor="start">access can see it there.</text><rect x="40" y="450" width="280" height="52" rx="26" fill="#CEEB48" stroke="none"/><text x="180" y="482" font-size="16" font-weight="650" fill="#11140A" text-anchor="middle">Restore to public storage</text><rect x="40" y="514" width="280" height="52" rx="26" fill="#20242A" stroke="none"/><text x="180" y="546" font-size="16" font-weight="650" fill="#EDEFF1" text-anchor="middle">Keep in Vault</text><rect x="127" y="718" width="106" height="4" rx="2" fill="#EDEFF1" stroke="none"/><text x="1" y="779" font-size="21" font-weight="700" fill="#11140A" text-anchor="start">Confirm public access</text><text x="1" y="806" font-size="15" font-weight="400" fill="#51594D" text-anchor="start">Explain visibility before moving a file.</text>
+</g>
+</g></svg>

@@ -1,0 +1,8 @@
+<resources>
+    <!-- Keep the lime splash free of the system's navigation-bar scrim. -->
+    <style name="Theme.Nova" parent="Theme.Nova.Base">
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+</resources>

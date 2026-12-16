@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      P2 font-200 re-fix for DownloadsScreen only. Numbers and byte values
+      stay on one line; their unit/name labels wrap on word boundaries.
+      Never edit the shared strings.xml.
+    -->
+    <string name="p2fix_downloads_allocated_value">%1$d%%</string>
+    <string name="p2fix_downloads_allocated_label">allocated</string>
+    <string name="p2fix_downloads_legend_nova">NOVA</string>
+    <string name="p2fix_downloads_legend_system">System OS</string>
+</resources>

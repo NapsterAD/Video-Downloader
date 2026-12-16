@@ -1,0 +1,62 @@
+{
+  "id": "NOVA-100",
+  "title": "Adopt the AI engineering framework and verify the baseline",
+  "status": "done",
+  "risk": "low",
+  "base_commit": "78c01203e091776636612421d80228a84e0ade8f",
+  "requirements": ["NFR-BUILD-001", "NFR-SEC-001"],
+  "dependencies": ["NOVA-007"],
+  "allowed_paths": [
+    "AGENTS.md",
+    "PROGRESS.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "README.md",
+    "TEST_PLAN.md",
+    "docs/",
+    "harness/",
+    "scripts/",
+    "tasks/",
+    ".github/workflows/"
+  ],
+  "protected_paths": [
+    "harness/",
+    "scripts/",
+    ".github/workflows/",
+    "docs/security/",
+    "docs/quality/TRACEABILITY.md"
+  ],
+  "acceptance": [
+    {
+      "id": "AC-PROC-001",
+      "behavior": "Canonical product, design, architecture, security, quality and operations docs exist with stable IDs and resolve their relative links.",
+      "verification": "scripts/check.ps1 -Profile docs"
+    },
+    {
+      "id": "AC-PROC-002",
+      "behavior": "A deterministic fast gate runs unit tests, lint, secret scan and debug assembly; failures return a non-zero exit code and write evidence.",
+      "verification": "scripts/check.ps1 -Profile fast"
+    },
+    {
+      "id": "AC-PROC-003",
+      "behavior": "The full gate builds debug and release, records test/lint counts and APK hashes, and runs device instrumentation when a device is attached.",
+      "verification": "scripts/verify.ps1"
+    },
+    {
+      "id": "AC-PROC-004",
+      "behavior": "Active task contracts validate against harness/task-schema.json, and release signing is checked rather than assumed.",
+      "verification": "harness/validators/validate-task.ps1 + scripts/check.ps1 -Profile signing"
+    }
+  ],
+  "constraints": [
+    "Do not modify, reset, stash or commit the uncommitted B1 Vault/UI work.",
+    "New artifacts are additive; existing dated evidence stays intact.",
+    "Do not claim a gate passed without a recorded command, exit code and report.",
+    "Do not add dependencies or change signing, permissions or crypto in this task.",
+    "Protected-path changes are authorized by the owner's framework-adoption request and must be reported explicitly."
+  ],
+  "required_checks": ["build", "static", "unit", "security", "docs"],
+  "max_attempts": 3,
+  "owner": "Repository owner",
+  "notes": "Framework source: C:/Users/AD/Downloads/AI_Engineering_Master_Framework_v2.md. Completed 2026-12-02 and re-verified 2026-12-03: fast/full/docs/security gates passed; unit 69 suites/606 tests; lint 0 errors/204 warnings/4 hints; secret scan 418 files/0 hits; APKs hashed; verify.ps1 -RequireDevice passed with 2/2 device tests on RMX3370 (API 33). The signing gate is expected to fail until NOVA-009; it is release-only and not part of this task's required checks. Evidence: docs/quality/TEST_REPORT.md and build/reports/harness/verify-20261203-065432/."
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neo-Luxe Editorial micro-captions for the setup + vault screens. -->
+    <string name="neo_rest_setup_eyebrow">Get started</string>
+    <string name="neo_rest_setup_note_label">Good to know</string>
+    <string name="neo_rest_vault_eyebrow">Private space</string>
+    <!-- The card eyebrow carries the security fact; the headline already says
+         "Vault locked", so repeating it here read as three identical titles. -->
+    <string name="neo_rest_vault_locked_label">Private · device lock</string>
+    <string name="neo_rest_vault_pin_label">Private · 6-digit PIN</string>
+    <string name="neo_rest_vault_no_lock_label">No device lock</string>
+</resources>

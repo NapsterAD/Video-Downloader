@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Full distribution flavor marker; legacy jniLibs packaging is configured per-variant in build.gradle.kts. -->
+    <application />
+</manifest>

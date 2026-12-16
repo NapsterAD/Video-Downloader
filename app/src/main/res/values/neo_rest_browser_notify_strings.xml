@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neo-Luxe rest (wave 2): browser settings + notification settings only.
+         Never move these into the shared strings.xml. -->
+
+    <!-- Micro-caption eyebrow above the display title on both screens. -->
+    <string name="neo_rest_browser_notify_eyebrow">Preferences</string>
+
+    <!-- Section label on the notification events card. -->
+    <string name="neo_rest_notify_section_events">Notification events</string>
+
+    <!-- Section label above the honest Android notification note. -->
+    <string name="neo_rest_notify_note_label">Good to know</string>
+</resources>

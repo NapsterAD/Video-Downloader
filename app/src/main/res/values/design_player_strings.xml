@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen 5 — media detail / player (design system additions) -->
+    <string name="design_player_queue">Download queue</string>
+    <string name="design_player_queue_ready">Ready to play</string>
+    <string name="design_player_queue_playing">Playing now</string>
+</resources>

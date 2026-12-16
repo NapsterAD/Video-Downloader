@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  NOVA is a browser + media downloader: direct MP4/audio hosts are frequently
+  http-only, so cleartext is permitted for arbitrary browsing/download hosts.
+  Navigation and downloads still reject every non-http(s) scheme in UrlValidator.
+  If a stricter posture is needed later, move specific media domains into
+  <domain-config cleartextTrafficPermitted="true"> entries.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

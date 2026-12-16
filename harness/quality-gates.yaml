@@ -1,0 +1,91 @@
+# NOVA quality gates
+# Declarative contract for scripts/check.ps1 and scripts/verify.ps1.
+# The YAML does not execute anything by itself; the scripts are the runner.
+# Commands show the Windows wrapper; CI uses the same scripts with ./gradlew.
+version: 1
+project: NOVA
+runner:
+  windows: ["pwsh", "-NoProfile", "-File", "scripts/check.ps1"]
+  fallback: ["powershell", "-NoProfile", "-File", "scripts/check.ps1"]
+
+checks:
+  - id: build-debug
+    description: Assemble the debug APK only (fast profile).
+    command: ["./gradlew.bat", "--console=plain", "assembleDebug"]
+    required: true
+    timeout_seconds: 900
+    evidence:
+      - app/build/outputs/apk/debug/app-debug.apk
+
+  - id: build
+    description: Assemble debug and release APKs from the verified tree.
+    command: ["./gradlew.bat", "--console=plain", "assembleDebug", "assembleRelease"]
+    required: true
+    timeout_seconds: 1200
+    evidence:
+      - app/build/outputs/apk/debug/app-debug.apk
+      - app/build/outputs/apk/release/app-release.apk
+
+  - id: static
+    description: Android Lint on the debug variant; zero errors, warnings recorded.
+    command: ["./gradlew.bat", "--console=plain", "lintDebug"]
+    required: true
+    timeout_seconds: 900
+    evidence:
+      - app/build/reports/lint-results-debug.xml
+      - app/build/reports/lint-results-debug.txt
+
+  - id: unit
+    description: JVM/Robolectric suite; zero failures, zero errors, zero skipped.
+    command: ["./gradlew.bat", "--console=plain", "testDebugUnitTest"]
+    required: true
+    timeout_seconds: 1200
+    evidence:
+      - app/build/test-results/testDebugUnitTest/
+      - app/build/reports/tests/testDebugUnitTest/
+
+  - id: security
+    description: High-confidence secret scan over source, config and canonical docs.
+    command: ["pwsh", "-NoProfile", "-File", "scripts/check.ps1", "-Profile", "security"]
+    required: true
+    timeout_seconds: 300
+
+  - id: docs
+    description: Canonical docs exist and relative links resolve; active task contracts validate.
+    command: ["pwsh", "-NoProfile", "-File", "scripts/check.ps1", "-Profile", "docs"]
+    required: true
+    timeout_seconds: 300
+
+  - id: device
+    description: Instrumentation on an attached device (WebView bridge, Vault secure window).
+    command: ["./gradlew.bat", "--console=plain", "connectedDebugAndroidTest"]
+    required_when: ["release", "ui", "vault"]
+    timeout_seconds: 1200
+    evidence:
+      - app/build/outputs/androidTest-results/connected/debug/
+
+  - id: signing
+    description: Release APK must not be signed with the public Android debug key.
+    command: ["pwsh", "-NoProfile", "-File", "scripts/check.ps1", "-Profile", "signing"]
+    required_when: ["release"]
+    timeout_seconds: 120
+    evidence:
+      - app/build/outputs/apk/release/app-release.apk
+
+profiles:
+  fast: [build-debug, static, unit, security]
+  full: [build, static, unit, security, docs]
+  security: [security]
+  docs: [docs]
+  signing: [signing]
+
+policy:
+  block_on_required_not_run: true
+  protect_validator_config: true
+  verify_against_final_commit: true
+  max_repair_attempts: 3
+  skipped_is_not_passed: true
+  secret_scan_failure: block
+  lint_error_failure: block
+  unit_failure: block
+  device_absent: not_run

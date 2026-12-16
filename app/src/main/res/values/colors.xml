@@ -1,0 +1,9 @@
+<resources>
+    <color name="nova_orange">#CEEB48</color>
+    <color name="nova_white">#FFFFFF</color>
+    <color name="nova_ink">#0E100C</color>
+    <color name="nova_surface_gray">#EEEFE8</color>
+    <color name="nova_accent_surface">#EAF4C6</color>
+    <color name="nova_splash_background">#CEEB48</color>
+    <color name="ic_launcher_background">#CEEB48</color>
+</resources>

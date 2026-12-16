@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Neo-Luxe Editorial restyle of the player (docs/NEO_LUXE_REST_SPEC.md).
+      New strings for this screen live ONLY here — never in shared strings.xml.
+      All values sit beside real item metadata and live playback state.
+    -->
+
+    <!-- Light micro-caption above the display title on the obsidian hero. -->
+    <string name="neo_rest_player_now_playing">Now playing</string>
+    <string name="neo_rest_player_preview_eyebrow">Preview</string>
+
+    <!-- Micro-caption on the white metadata card. -->
+    <string name="neo_rest_player_details">Details</string>
+
+    <!-- Light hero badge for a local, downloaded file. -->
+    <string name="neo_rest_player_offline">Offline</string>
+</resources>

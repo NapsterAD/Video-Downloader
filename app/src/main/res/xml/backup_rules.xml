@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Media and its absolute-path Room index are device-local. -->
+    <exclude domain="database" path="nova.db" />
+    <exclude domain="database" path="nova.db-shm" />
+    <exclude domain="database" path="nova.db-wal" />
+    <exclude domain="file" path="vault/" />
+    <exclude domain="file" path="vault_journals/" />
+    <exclude domain="file" path="downloads/" />
+    <exclude domain="file" path="datastore/" />
+    <!-- Pre-2-Dec install marker (now in noBackupFilesDir). -->
+    <exclude domain="sharedpref" path="nova_install_state.xml" />
+    <exclude domain="external" path="." />
+</full-backup-content>

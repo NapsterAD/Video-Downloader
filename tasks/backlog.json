@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "source": "docs/product/REQUIREMENTS.md + docs/security/RISKS.md",
+  "status_values": ["proposed", "in_progress", "blocked", "done", "cancelled"],
+  "tasks": [
+    {
+      "id": "NOVA-001",
+      "title": "Five-destination Compose shell, browser, tabs and settings",
+      "status": "done",
+      "risk": "low",
+      "requirements": ["FR-NAV-001", "FR-BRW-001", "FR-SET-001"],
+      "evidence": "NovaNavigationUiTest, LibraryAndBrowserViewModelTest, device screenshots",
+      "notes": "Settings persistence has no dedicated JVM test (see NOVA-014)."
+    },
+    {
+      "id": "NOVA-002",
+      "title": "Multi-layer media detection and play-first selection",
+      "status": "done",
+      "risk": "moderate",
+      "requirements": ["FR-DET-001", "FR-DET-002", "FR-DET-003"],
+      "evidence": "MediaSnifferTest, NovaMediaBridgeTest, BrowserPlaybackSelectionTest, CandidateProberTest"
+    },
+    {
+      "id": "NOVA-003",
+      "title": "Room-backed queue with verified Range/206 resume",
+      "status": "done",
+      "risk": "high",
+      "requirements": ["FR-DL-001", "FR-DL-002", "FR-DL-003", "FR-DL-004"],
+      "evidence": "ResumeValidatorTest, HttpDownloadWorkerTest, DownloadDaoTest, device MD5 and process-kill pass"
+    },
+    {
+      "id": "NOVA-004",
+      "title": "Native HLS and segmented DASH download, remux/merge",
+      "status": "done",
+      "risk": "moderate",
+      "requirements": ["FR-DL-005", "FR-DL-006"],
+      "evidence": "HlsPlaylistParserTest, HlsDownloadWorkerTest, MpdParserTest, DashDownloadWorkerTest"
+    },
+    {
+      "id": "NOVA-005",
+      "title": "MediaStore publish to Movies/Nova and Music/Nova",
+      "status": "done",
+      "risk": "moderate",
+      "requirements": ["FR-DL-008", "INV-STOR-001"],
+      "evidence": "DownloadFilesTest, API 33 Gallery pass",
+      "notes": "API 26-28 remains unverified (NOVA-012)."
+    },
+    {
+      "id": "NOVA-006",
+      "title": "Library, full-screen Media3 player and background audio",
+      "status": "done",
+      "risk": "low",
+      "requirements": ["FR-LIB-001", "FR-LIB-002", "FR-PLY-001"],
+      "evidence": "LibraryAndBrowserViewModelTest, PlaybackPositionsTest, NovaHttpDataSourceTest"
+    },
+    {
+      "id": "NOVA-007",
+      "title": "B1 encrypted Vault (Tink streaming AEAD + dual-slot envelope)",
+      "status": "done",
+      "risk": "high",
+      "requirements": ["FR-VLT-001", "FR-VLT-002", "FR-VLT-003", "INV-VLT-001", "INV-VLT-002"],
+      "evidence": "VaultCryptoTest, VaultEnvelopeTest, EncryptedVaultRepositoryTest, API 33 credential/FLAG_SECURE pass",
+      "notes": "Implemented in the working tree, uncommitted. Do not reset or commit without owner instruction (NOVA-017). API 26-28 unverified."
+    },
+    {
+      "id": "NOVA-008",
+      "title": "Canonical docs, harness, quality gates and CI",
+      "status": "done",
+      "risk": "low",
+      "requirements": ["NFR-BUILD-001", "NFR-SEC-001"],
+      "evidence": "tasks/active/NOVA-100.json; docs/quality/TEST_REPORT.md; docs/quality/HARDENING_CHECKLIST.md; build/reports/harness/",
+      "notes": "Completed 2026-12-02. Device instrumentation was not_run in the 2026-12-02 pass (phone detached); the 2026-12-03 verify.ps1 -RequireDevice run passed 2/2 on RMX3370 (API 33)."
+    },
+    {
+      "id": "NOVA-009",
+      "title": "Replace debug signing with a production upload key",
+      "status": "blocked",
+      "risk": "high",
+      "requirements": ["NFR-BUILD-001"],
+      "blocked_by": "Owner must supply key material and custody decision (R-001).",
+      "notes": "Release workflow fails while the APK cert is the public Android debug key."
+    },
+    {
+      "id": "NOVA-010",
+      "title": "Resolve MANAGE_EXTERNAL_STORAGE Play-policy decision",
+      "status": "proposed",
+      "risk": "high",
+      "requirements": ["FR-SEC-001", "NFR-PRIV-001"],
+      "blocked_by": "Distribution channel decision (R-002).",
+      "notes": "Remove the permission or ship and declare the advanced capability; do not submit with an unused all-files permission."
+    },
+    {
+      "id": "NOVA-011",
+      "title": "Add SSRF/private-address guard for user-supplied URLs",
+      "status": "done",
+      "risk": "moderate",
+      "requirements": ["FR-SEC-001"],
+      "evidence": "PrivateAddressGuardTest, DohDnsTest; Settings allowLocalNetwork; DownloadModule + NewPipeOkHttpDownloader wiring",
+      "notes": "Completed 2026-12-03. Default-deny for loopback/RFC1918/CGNAT/link-local/IPv6 ULA; explicit Settings opt-in. WebView deliberately unfiltered (browser)."
+    },
+    {
+      "id": "NOVA-012",
+      "title": "Verify API 26-28 public storage and Vault behaviour",
+      "status": "proposed",
+      "risk": "moderate",
+      "requirements": ["NFR-COMPAT-001", "FR-DL-008", "FR-VLT-003"],
+      "notes": "Requires emulator/device matrix and provider-specific tests (R-005)."
+    },
+    {
+      "id": "NOVA-013",
+      "title": "Define and measure startup, frame and battery budgets",
+      "status": "proposed",
+      "risk": "moderate",
+      "requirements": ["NFR-PERF-001"],
+      "notes": "No approved budget or measurement exists (R-008)."
+    },
+    {
+      "id": "NOVA-014",
+      "title": "Add DataStore persistence test",
+      "status": "done",
+      "risk": "low",
+      "requirements": ["FR-SET-001"],
+      "evidence": "SettingsDataStoreTest (real file, reopen boundary, clamping, unknown-value fallback)",
+      "notes": "Completed 2026-12-03. Uses the production Preferences DataStore mapping over a temp file."
+    },
+    {
+      "id": "NOVA-015",
+      "title": "Add conversion publish/restart end-to-end test",
+      "status": "done",
+      "risk": "moderate",
+      "requirements": ["FR-DL-007"],
+      "evidence": "DownloadCoordinatorConversionTest (SOURCE_READY resume without network; missing source re-downloads)",
+      "notes": "Completed 2026-12-03. Drives the real coordinator, workers, converter seam and public publisher seam."
+    },
+    {
+      "id": "NOVA-016",
+      "title": "Vault B1.5: verify/regenerate recovery code",
+      "status": "done",
+      "risk": "high",
+      "requirements": ["FR-VLT-001", "FR-VLT-002"],
+      "evidence": "EncryptedVaultRepositoryTest, VaultRecoveryViewModelTest; VaultAdmin.verifyRecoveryCode/regenerateRecoveryCode; unlocked Vault dialog",
+      "notes": "Verify/regenerate delivered 2026-12-03; old code revoked immediately. Encrypted export/restore remains tracked as NOVA-018."
+    },
+    {
+      "id": "NOVA-018",
+      "title": "Encrypted Vault export and restore",
+      "status": "proposed",
+      "risk": "high",
+      "requirements": ["FR-VLT-001", "FR-VLT-002"],
+      "notes": "Deliberate out-of-app copy with user-supplied passphrase, restore path and tests; reduces uninstall/forensic loss (R-011/R-017). Requires format/version review."
+    },
+    {
+      "id": "NOVA-017",
+      "title": "Commit the B1 Vault work in coherent reviewed slices",
+      "status": "proposed",
+      "risk": "high",
+      "requirements": ["INV-VLT-001", "INV-VLT-002"],
+      "blocked_by": "Explicit owner authorization; the tree also contains unrelated UI work.",
+      "notes": "Never reset/stash. Split by concern, keep tests with code, record evidence per slice (R-009)."
+    }
+  ]
+}

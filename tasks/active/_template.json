@@ -1,0 +1,27 @@
+{
+  "id": "NOVA-999",
+  "title": "Replace with the approved task title",
+  "status": "proposed",
+  "risk": "low",
+  "base_commit": null,
+  "requirements": ["FR-XXX-001"],
+  "dependencies": [],
+  "allowed_paths": ["app/src/main/java/com/nova/downloader/"],
+  "protected_paths": ["harness/", "scripts/", ".github/workflows/"],
+  "acceptance": [
+    {
+      "id": "AC-XXX-001",
+      "behavior": "Describe the observable behavior, including the negative path.",
+      "verification": "Name the exact command, test or device check."
+    }
+  ],
+  "constraints": [
+    "No unrelated refactoring.",
+    "No unapproved dependency or permission changes.",
+    "No weakening of existing acceptance tests."
+  ],
+  "required_checks": ["build", "static", "unit", "security"],
+  "max_attempts": 3,
+  "owner": "Repository owner",
+  "notes": "Copy to <ID>.json and replace every placeholder."
+}

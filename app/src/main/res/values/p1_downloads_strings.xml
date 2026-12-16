@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- P1 downloads fixes. New strings live here, never in shared strings.xml. -->
+    <string name="p1_downloads_source_file">%1$s · remote source</string>
+    <string name="p1_downloads_source_remote">Remote source</string>
+</resources>
